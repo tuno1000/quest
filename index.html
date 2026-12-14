@@ -1402,6 +1402,34 @@ SISTER:{sc:3,pal:{"H":"#eeeeee","W":"#d1c4e9","w":"#9575cd","E":"#ff4081","G":"#
 ".......WWWW..............WWWW.......",
 "......GWGWG..............GWGWG......",
 ]},
+BOUNCER:{sc:3,pal:{"K":"#111111","F":"#d9a070","G":"#1a1a1a","g":"#9e9e9e","M":"#7b3b3b","B":"#212121","W":"#f5f5f5","R":"#c62828"},rows:[
+".....KKKKKKKK.......",
+"....KKKKKKKKKK......",
+"....KKKKKKKKKK......",
+"....FFFFFFFFFF......",
+"....GGGGFFGGGG......",
+"....GGgGFFGgGG......",
+"....FFFFFFFFFF......",
+"....FFFFFFFFFF......",
+".....FFFMMFFF.......",
+"......FFFFFF........",
+"...BBBBBWWBBBBB.....",
+"..BBBBBBWRBBBBBB....",
+".BBBBBBBWRBBBBBBB...",
+".BBBBBBBWRBBBBBBB...",
+".BBBBBBBWRBBBBBBB...",
+".BBB.BBBWWBBB.BBB...",
+".FFF.BBBBBBBB.FFF...",
+".FFF.BBBBBBBB.FFF...",
+".....BBBBBBBB.......",
+".....BBBB.BBBB......",
+".....BBBB.BBBB......",
+".....BBBB.BBBB......",
+".....BBBB.BBBB......",
+".....BBB...BBB......",
+"....KKKK...KKKK.....",
+"....KKKK...KKKK.....",
+]},
 };
 function tone(hex,f){
   const v=[1,3,5].map(i=>parseInt(hex.substr(i,2),16))
@@ -1504,6 +1532,10 @@ const HORSE_F = [["........CC..........", ".......CCCs.........", "........SS...
 const tTKEIBA = SP(["bbbbbbbbbbbbbbbb", "bwwwwwwwwwwwwwwb", "bwnnnnnnnnnnnnwb", "bwnggggggggggnwb", "bwnggUggggUggnwb", "bwnggUggggUggnwb", "bwnggUggggUggnwb", "bwngggUUUUgggnwb", "bwnggggggggggnwb", "bwnggggggggggnwb", "bwnnnnnnnnnnnnwb", "bwwwwwwwwwwwwwwb", "bwwwwddddwwwwwwb", "bwwwwddddwwwwwwb", "bwwwwddddwwwwwwb", "bbbbbddddbbbbbbb"],{b:"#6d4c41",w:"#efe3c8",n:"#4e342e",g:"#2e7d32",U:"#ffd54f",d:"#5d4037"});   // けいばじょうの いりぐち
 const tFENCE = SP(["gggggggggggggggg", "gggggggggggggggg", "gggggggggggggggg", "gwggggggwggggggg", "wwwwwwwwwwwwwwww", "wsssssssssssssss", "gwggggggwggggggg", "gwggggggwggggggg", "gwggggggwggggggg", "wwwwwwwwwwwwwwww", "wsssssssssssssss", "gwggggggwggggggg", "gsggggggsggggggg", "gggggggggggggggg", "gggggggggggggggg", "gggggggggggggggg"],{g:"#3f8f3f",w:"#ffffff",s:"#9e9e9e"});   // けいばじょうの さく
 const tTURF = SP(["LLLLLLLLLLLLLLLL", "LLLLLLLLLLLLLLLL", "LLLLLLLLLLLLLLLL", "LLLLLLLLLLLLLLLL", "llllllllllllllll", "llllllllllllllll", "llllllllllllllll", "llllllllllllllll", "LLLLLLLLLLLLLLLL", "LLLLLLLLdLLLLLLL", "LLLLLLLLLLLLLLLL", "LLLdLLLLLLLLLLLL", "llllllllllllllll", "lllllllllllldlll", "llllllllllllllll", "llllllllllllllll"],{L:"#7cc46f",l:"#6db760",d:"#5a9a4f"});   // ばば(しば)
+const tCAFE = SP(["wwwwwwwwwwwwwwww", "wPPPPPPPPPPPPPPw", "wPppppppppppppPw", "wPpHHpppppHHppPw", "wPpHHHHpHHHHppPw", "wPpHHHHHHHHHppPw", "wPppHHHHHHHpppPw", "wPpppHHHHHppppPw", "wPppppHHHpppppPw", "wPpppppHpppppPPw", "wPPPPPPPPPPPPPPw", "wwwwwwwwwwwwwwww", "wwwwddddddddwwww", "wwwwddddddddwwww", "wwwwddddddddwwww", "bbbbddddddddbbbb"],{w:"#3a2340",P:"#ff4fa3",p:"#ffd1ea",H:"#ff1f7a",d:"#24131f",b:"#1a0f17"});   // コンカフェの かんばん
+const tGACHA = SP(["................", "....RRRRRRRR....", "...RRRRRRRRRR...", "...RCCCCCCCCR...", "...RCyCbCgCCR...", "...RCCrCCyCCR...", "...RCgCCbCrCR...", "...RCCCCCCCCR...", "...RRRRRRRRRR...", "...RRRkkRRRRR...", "...RRRkkRRSRR...", "...RRRRRRRSRR...", "...RRRRRRRRRR...", "...RkkkkkkkkR...", "...RRRRRRRRRR...", "................"],{".":"#5a5560",R:"#1e88e5",C:"#e3f2fd",y:"#fdd835",b:"#42a5f5",g:"#66bb6a",r:"#ef5350",k:"#0d2a4a",S:"#cfd8dc"});   // カプセルトイ
+const tBAR = SP(["wwwwwwwwwwwwwwww", "wRRRRRRRRRRRRRRw", "wRkkkkkkkkkkkkRw", "wRkYYYYYYYYYkkRw", "wRkkYYYYYYYkkkRw", "wRkkkYYYYYkkkkRw", "wRkkkkYYYkkkkkRw", "wRkkkkkYkkkkkkRw", "wRkkkkkYkkkkkkRw", "wRkkkkYYYkkkkkRw", "wRRRRRRRRRRRRRRw", "wwwwwwwwwwwwwwww", "wwwwddddddddwwww", "wwwwddddddddwwww", "wwwwddddddddwwww", "bbbbddddddddbbbb"],{w:"#2a1a1a",R:"#ff1744",k:"#120808",Y:"#ffd740",d:"#1a0d0d",b:"#0d0606"});   // バーの かんばん
+const tKOBAN = SP(["wwwwwwwwwwwwwwww", "wBBBBBBBBBBBBBBw", "wBWWWWWWWWWWWWBw", "wBWBBWWBBWWBBWBw", "wBWBBWWBBWWBBWBw", "wBWWWWWWWWWWWWBw", "wBBBBBBBBBBBBBBw", "wwwwwwwRRwwwwwww", "wwwwwwwRRwwwwwww", "wwwwwwwwwwwwwwww", "wwwwwwwwwwwwwwww", "wwwwwwwwwwwwwwww", "wwwwddddddddwwww", "wwwwddddddddwwww", "wwwwddddddddwwww", "bbbbddddddddbbbb"],{w:"#e0e0e0",B:"#1a237e",W:"#e3f2fd",R:"#e53935",d:"#455a64",b:"#263238"});   // こうばん
 const recolor = (t,p)=> SP(t.rows, Object.assign({}, t.pal, p));
 const FFLOOR = {f:"#3a2f1e", g:"#4a3c27"};
 const FTILES = {"#":tFWALL, ",":recolor(tFLOOR,FFLOOR), "<":recolor(tSTAIR,{f:"#3a2f1e",L:"#a5d6a7",l:"#558b2f"}),
@@ -1561,7 +1593,7 @@ const MAPSRC = [
 "M..MMM......FFFF....~~.DDDD.DDDD...M..~~~~~~.......F.~~~~~~~~~~~MM..MM.............M",
 "M...........FFFF....~~.DDDDDDDDD.......~~~~..........~~~~~~~~~~~MM..MM....FFFFFF...M",
 "M...........FFF.....~~..DDDDDDD......................~~~~~~~~~~~MM..MM...FFFFFFFF..M",
-"M...................~~...........................DDDD.~~~~~~~~~~.........FFF.FFFF..M",
+"M.......T...........~~...........................DDDD.~~~~~~~~~~.........FFF.FFFF..M",
 "MMM...MM.....MM.....~~........MMM..M............DDDDD.~~~~~~~~~~.........FFFFFFFF..M",
 "M...................~~..................FFFFF...DDDDDbbbbbbbbbbb.........FFFFFFFF..M",
 "M...................~~.......FFFFFF.....FFFFF...DDDDD~~~~~~~~~~~..........FFFFFF...M",
@@ -1574,7 +1606,7 @@ const MAPSRC = [
 "M.DDDDDDDDDD....~~~~~~~~~~~..................MMMMM....~~~~~~~~~~......MMMMM.DDDDDDDM",
 "M.DDDDDDDDDD...~~~~~~~~~~~~~.................MMMM.....~~~~~~~~~~......MMMMM.DDDDDDDM",
 "M..DDDDDDDD....~~~~~~~~~~~~~..MMMM....FFFFF...........~~~~~~~~~~.......MMM..DDD.DDDM",
-"M..............~~~~~~~~~~~~~.MMMMMM..FFFFFFF..........~~~~~~~~~~............DDDDDDDM",
+"M..............~~~~~~~~~~~~~.MMMMMM..FFFFFFF..........~~~~~~~~~~......T.....DDDDDDDM",
 "M....MMMM......~~~~~~~~~~~~~.MMMMMM..FFFFFFF...........~~~~~~~~~............DDDDDDDM",
 "M...MMMMMM.......~~~~~~~~~...MMMMMM..FFFFFFF...........~~~~~~~~~............DDDDDDDM",
 "M...MMMMMM..........~~...............FFFFFFF...........~~~~~~~~~.FFFFF.......DDDDD.M",
@@ -1744,9 +1776,23 @@ TOWNS.horn = { name:"ホルンの村", world:{x:72,y:20}, inn:25, map:TOWNS.bern
   tiles:townTiles(recolor(tTROOFR,{R:"#2e7d32",r:"#1b5e20",L:"#66bb6a",k:"#0d3b12"})),
   npc:{ "1":{look:"NPC_INN", role:"inn"}, "2":{look:"NPC_SMITH", role:"arms"}, "3":{look:"NPC_SHOP", role:"item"}, "4":{look:"NPC_PRIEST", role:"church"},
         "5":{look:"NPC_OLD",  talk:["「ここは うみの むこうの はての村じゃ」","「あの ながい はしは むかしの ゆうしゃが かけたと つたわっておる」"]},
-        "6":{look:"NPC_WOMAN",talk:["「このあたりの まものは とても つよいの」","「やどやで しっかり やすんでいってね」","「ずっと みなみの はてには カジノの ある まち","  ラスベルが あるそうよ」"]},
+        "6":{look:"NPC_WOMAN",talk:["「このあたりの まものは とても つよいの」","「やどやで しっかり やすんでいってね」","「ずっと みなみの はてには カジノの ある まち","  ラスベルが あるそうよ」","「みなみの さばくの てまえには ネオンが ひかる","  ふしぎな まち アキハバラも あるんだって」"]},
         "0":{look:"NPC_SWORD", role:"adv"}, "7":{look:"NPC_OLD", quest:4}, "8":{look:"NPC_MAN", talk:["「はしの むこうから きたのかい? ずいぶん ながい たびを したね」","「きたの やまの ほらあなの おくには"," でんせつの りゅうが ねむっているそうだ」","「まおうより つよいって うわさだ。Lv100は ないと はなしにならんぞ」"]},
         "9":{look:"NPC_SWORD", talk:["「ベルナの村の けんしは わしの あにじゃ。","  あにじゃの しれんは きびしいぞ」"]} } };
+TOWNS.kabuki = { name:"カブキチョウ", world:{x:8,y:28}, inn:40, map:["ttttttttttttttttttttt", "t.RRR..RRRRR...RRR..t", "t.WIW..WWkWW...WXW..t", "t..1.....5..6...4...t", "t,,,,,,,,,,,,,,,,,,,t", "t.RRR.........RRRRR.t", "t.WHW.........WWgWW.t", "t..3.....8......7...t", "t...................t", "t....9..............t", "t.........,.........t", "tttttttttt>tttttttttt"],
+  tiles:Object.assign(townTiles(recolor(tTROOFR,{R:"#c62828",r:"#7f0000",L:"#ffcdd2",k:"#3e0000"})), {k:tBAR, g:tKOBAN}),
+  npc:{ "1":{look:"NPC_INN", role:"inn"}, "3":{look:"NPC_SHOP", role:"item"}, "4":{look:"NPC_PRIEST", role:"church"},
+        "5":{look:"NPC_MAN", role:"barCatch"}, "6":{look:"NPC_WOMAN", role:"barLure"},
+        "7":{look:"NPC_SWORD", talk:["けいびへい「ここは こうばんだ」","けいびへい「キャッチに ついていくのは きけんだぞ。","  とくに しらない ひとに『やすい みせ しってる』と","  さそわれたら まず うたがえ」","けいびへい「ぼったくられたら『けいびへいを よぶ』んだ。かけつけるぞ」"]},
+        "8":{look:"NPC_MAN", talk:["「ここは ねむらない まち カブキチョウ」","「ネオンは きれいだけど よるの さそいには きを つけな」"]},
+        "9":{look:"NPC_OLD", talk:["「むかしは この あたりも のどかな はらっぱ だったんじゃが…」"]} } };
+TOWNS.akiba = { name:"アキハバラ", world:{x:70,y:41}, inn:30, map:["ttttttttttttttttttttt", "t.RRR..RRR...RRRRR..t", "t.WIW..WHW...WWkWW..t", "t..1....3....5......t", "t,,,,,,,,,,,,,,,,,,,t", "t.RRR...f.f.f...RRR.t", "t.WAW...........WXW.t", "t..2.....7.......4..t", "t...................t", "t...8.........9.....t", "t.........,.........t", "tttttttttt>tttttttttt"],
+  tiles:Object.assign(townTiles(recolor(tTROOFR,{R:"#ff4fa3",r:"#b0307a",L:"#ffd1ea",k:"#4a1030"})), {k:tCAFE, f:tGACHA}),
+  npc:{ "1":{look:"NPC_INN", role:"inn"}, "2":{look:"NPC_SMITH", role:"arms"}, "3":{look:"NPC_SHOP", role:"item"}, "4":{look:"NPC_PRIEST", role:"church"},
+        "5":{look:"NPC_WOMAN", role:"cafe"},
+        "7":{look:"NPC_MAN", talk:["「デュフフ… ここは でんきと ゆめの まち アキハバラですぞ」","「ふっかつのじゅもんを ノートに かきうつすのが","  せっしゃの まいにちの たのしみでござる」"]},
+        "8":{look:"NPC_OLD", talk:["「コンカフェの きゃくひきには ついていっちゃ いかん」","「…わしは もう 3かい ひっかかった」","「にしの はずれの カブキチョウは もっと こわいぞ…」"]},
+        "9":{look:"NPC_MAN", talk:["「ガチャは ゆうしゃの たしなみ!」","「でんせつの カードが でるまで まわすのが ほんとうの ゆうき!」"]} } };
 TOWNS.lasbel = { name:"ラスベルの町", world:{x:80,y:47}, inn:40, map:["ttttttttttttttttttttt", "t.RRR...RRR....RRR..t", "t.WIW...WHW....WXW..t", "t..1,,,,,3,,,,,,4...t", "t.........,.....6...t", "t.WWWWWWWWrWWWWWWWW.t", "t.WJrJrJrrrrrJrJrJW.t", "t.WrrrrrrrrrrrrrrrW.t", "t.Wrr7rrrrrrrrr8rrW.t", "t.WrrrrrrrrrrrrrrrW.t", "t.WrPPrrrrrrrrPPrrW.t", "t.Wrrrrrrr5rrrrrrrW.t", "t.WWWWWWWWWWWWWWWWW.t", "t...........2.......t", "t..fffffffffffffff..t", "t..fkkkkkkkkkkkkkf..t", "t..fk...........kf..t", "t..fk....~~~....kf..t", "t..fk...........kf..t", "t..fkkkkkkkkkkkkkf..t", "t..fffffffffffffff..t", "t.........N...9.....t", "t.........,.........t", "tttttttttt>tttttttttt"],
   tiles:Object.assign(townTiles(recolor(tTROOFR,{R:"#c9a227",r:"#8d6e00",L:"#ffe082",k:"#5d4300"})), {r:CTILES.r, J:tSLOT, P:tPOKERT, N:tTKEIBA, f:tFENCE, k:tTURF}),
   npcBg:{"5":"r","7":"r","8":"r"},
@@ -1816,7 +1862,7 @@ const DORF = {x:27, y:25};   // まおうじょうの みなみの さばくで 
 const DESC = {stage:0};       // 0: たおれている 1: まものを おいはらった(つれていける)
 const dorfHere = (x,y)=> x===DORF.x && y===DORF.y && !Q.active[6] && !Q.done[6];
 const tile = (x,y)=> (!inTown && !inDungeon && linaHere(x,y)) ? "V" : (!inTown && !inDungeon && dorfHere(x,y)) ? "Y" : inTown ? ttile(x,y) : inDungeon ? dtile(x,y) : ((x<0||y<0||x>=MW||y>=MH) ? "M" : MAPSRC[y][x]);
-const walkable = t => !("M~#op$cGtRWIAHXZiVQYKJPNfk".includes(t)) && !(t>="0" && t<="9");
+const walkable = t => !("M~#op$cGtRWIAHXZiVQYKJPNfkg".includes(t)) && !(t>="0" && t<="9");
 
 /* ---------- そうび ---------- */
 const WEAPONS = [{n:"なし",v:0},{n:"どうのつるぎ",v:4,g:60},{n:"てつのつるぎ",v:8,g:180},{n:"はがねのつるぎ",v:12,g:450},
@@ -2076,7 +2122,7 @@ function drawBattle(){
   if(enemies.length){
     const f = enemies[0];
     ctx.font='11px '+FONT; ctx.textAlign="center";
-    const nm = multi ? `${f.adv ? "あらくれ ぼうけんしゃ" : f.base}${f.blv?" Lv"+f.blv:""} ×${enemies.filter(e=>e.hp>0).length}` : (f.blv ? `${f.name} Lv${f.blv}` : f.name);
+    const nm = multi ? `${f.adv ? "あらくれ ぼうけんしゃ" : f.bouncer ? "こわもての くろふく" : f.base}${f.blv?" Lv"+f.blv:""} ×${enemies.filter(e=>e.hp>0).length}` : (f.blv ? `${f.name} Lv${f.blv}` : f.name);
     ctx.fillStyle="#000"; ctx.fillText(nm, CW/2+1, 151);
     ctx.fillStyle="#fff"; ctx.fillText(nm, CW/2, 150);
     if(!multi && (f.boss||f.mini)){
@@ -2170,6 +2216,10 @@ function tryMove(dx,dy,dir){
     if(t==="J"){ drawField(); return slotStart(); }
     if(t==="P"){ drawField(); return pokerStart(); }
     if(t==="N"){ drawField(); return keibaStart(); }
+    if(curT===TOWNS.akiba && t==="k"){ drawField(); return cafeEnter(); }
+    if(curT===TOWNS.kabuki && t==="k"){ drawField(); return barEnter("door"); }
+    if(curT===TOWNS.kabuki && t==="g"){ drawField(); return say(["「こうばん」と かいてある。","なかから けいびへいが みまもっている。"], fieldMsgEnd); }
+    if(curT===TOWNS.akiba && t==="f"){ drawField(); return gachaMenu(); }
   }
   if(inDungeon){
     if(t==="Z"){ drawField(); return enterCastle(); }
@@ -2240,6 +2290,9 @@ function talkNPC(n){
   if(n.role==="item") return itemShop();
   if(n.role==="coin") return coinShop();
   if(n.role==="adv") return advEncounter();
+  if(n.role==="cafe") return cafeTout();
+  if(n.role==="barCatch") return barCatch();
+  if(n.role==="barLure") return barLure();
   if(n.role==="prize") return prizeShop();
   if(n.role==="church"){
     msgwin.textContent = "しんぷ「よくぞ まいられた。なにを のぞまれる?」";
@@ -2250,7 +2303,10 @@ function talkNPC(n){
 }
 function itemShop(){
   msgwin.textContent = `どうぐや「やくそうは 12ゴールドだよ」(もちがね ${P.gold}G)`;
-  openMenu([`やくそうを かう (12G)`,"やめる"], i=>{
+  const nf = fishCount();
+  openMenu([`やくそうを かう (12G)`,"つりどうぐを かう", `さかなを うる${nf ? " ("+nf+"ひき)" : ""}`,"やめる"], i=>{
+    if(i===1) return rodShop();
+    if(i===2) return fishSell();
     if(i!==0) return say(["どうぐや「まいど!」"], fieldMsgEnd);
     if(P.gold<12) return say(["どうぐや「おかねが たりないよ!」"], fieldMsgEnd);
     P.gold -= 12; P.herbs++; updateStat();
@@ -2293,6 +2349,7 @@ function enterCastle(){
 
 /* ---------- 戦闘 ---------- */
 function pickEnemy(){
+  if(BOUNTY.cur && BOUNTY.cur.wanted && !BOUNTY.cur.ok && rnd(5)===0 && !(inDungeon && curD===DUNG.castle)) return wantedProto(BOUNTY.cur);   // しょうきんくび
   if(rnd(40)===0 && !(inDungeon && curD===DUNG.castle)) return ojisanProto();   // なべかぶりおじさん
   if(inDungeon){
     if(curD===DUNG.peak){ const pp = [MONS.find(m=>m.name==="ふぶきりゅう"), BONEDRAGON, MONS.find(m=>m.name==="デスドラゴン")]; return pp[rnd(pp.length)]; }
@@ -2356,6 +2413,8 @@ function startBattle(proto, force){
     ? ["いんらんが あらわれた!","あまい かおりが ただよってくる…!"]
     : enemy.ojisan
     ? ["なべかぶりおじさんが あらわれた!","おじさん「やあ! いい てんきだねえ」"]
+    : enemy.wanted
+    ? [`しょうきんくび ${enemy.name}が あらわれた!!`,"ただならぬ けはいを かんじる…!"]
     : (n>1 && proto.boss) ? [`${proto.name}が あらわれた!`, `${proto.name}は ぶんしんした!! (${n}たい)`]
     : (n>1 && proto.mini) ? [`${proto.name}が ${n}たい あらわれた!`]
     : n>1 ? [`${proto.name}が ${n}ひき あらわれた!`]
@@ -2532,7 +2591,7 @@ function useHerb(){
 }
 function tryRun(){
   if(enemy.boss||enemy.mini) return say([`しかし まわりこまれてしまった!`], enemyTurn);
-  if(enemy.noRun) return say(["ひとを おいて にげるわけには いかない!"], enemyTurn);
+  if(enemy.noRun) return say([enemy.bouncer ? "くろふくが でぐちを ふさいでいる!" : "ひとを おいて にげるわけには いかない!"], enemyTurn);
   if(rnd(3)!==0){
     say(["ゆうしゃは にげだした!"], ()=>{ endBattle(false); });
   } else {
@@ -2550,6 +2609,7 @@ function checkGroupDown(){
     if(f.boss) return say(lines, ()=> f.next ? bossTransform() : bossDefeated());
     const exp = enemies.reduce((a,e)=>a+e.exp,0), g = enemies.reduce((a,e)=>a+e.g,0);
     if(f.guard) lines.push(curD.winN);
+    else if(f.bouncer) lines.push("くろふくたちを たおした!");
     else if(f.adv) lines.push("あらくれたちを こらしめた!", "「お… おぼえてやがれー!!」", "あらくれたちは しっぽを まいて にげていった。");
     else lines.push("まものの むれを やっつけた!");
     lines.push(`けいけんち ${exp}  ${g}ゴールドを かくとく!`, ...questKill(enemies));
@@ -3053,6 +3113,7 @@ function endingMenu(){
   }, 60);
 }
 function gameOver(){
+  if(CAFE.fight) return cafeLose();
   if(LEG.trial) return LEG.trial==="sister" ? sisterLose() : LEG.trial==="mother" ? motherLose() : fatherLose();
   say(["ゆうしゃは しんでしまった!"], ()=>{
     state="gameover";
@@ -3727,6 +3788,305 @@ function sisterLose(){
   });
 }
 
+/* ---------- つり ---------- */
+P.rod = 0; P.fish = {};   // rod: 0なし 1つりざお 2りっぱな つりざお / fish: さかなの なまえ → [かず, うりね ごうけい]
+const RODS = [null, {n:"つりざお", g:150}, {n:"りゅうこつの つりざお", g:3000}];
+const FISHES = [   // w: つれやすさ(つりざお) / w2: りっぱな つりざお / cm: おおきさ
+  {n:"イワシ",   w:30, w2:18, g:4,   cm:[12,20]},
+  {n:"アジ",     w:26, w2:18, g:8,   cm:[15,35]},
+  {n:"サバ",     w:18, w2:16, g:14,  cm:[25,45]},
+  {n:"カサゴ",   w:12, w2:12, g:30,  cm:[15,30]},
+  {n:"タイ",     w:6,  w2:10, g:70,  cm:[30,70]},
+  {n:"ヒラメ",   w:4,  w2:8,  g:110, cm:[35,80]},
+  {n:"カツオ",   w:4,  w2:8,  g:90,  cm:[40,90]},
+  {n:"マグロ",   w:1,  w2:4,  g:400, cm:[90,250]},
+  {n:"リュウグウノツカイ", w:0.3, w2:1.5, g:1200, cm:[200,500]},
+  {n:"ながぐつ", w:6,  w2:3,  g:1,   cm:[25,30], junk:true},
+  {n:"あきびん", w:4,  w2:2,  g:0,   cm:[20,25], junk:true},
+  {n:"たからばこ", w:0.6, w2:1.5, g:0, cm:[30,30], chest:true},
+];
+const fishCount = ()=> Object.values(P.fish).reduce((a,v)=>a+v[0], 0);
+function rodShop(){
+  msgwin.textContent = `どうぐや「つりは いいぞお」 いま: ${P.rod ? RODS[P.rod].n : "なし"} (もちがね ${P.gold}G)`;
+  openMenu([...RODS.slice(1).map((r,i)=>`${P.rod===i+1?"E ":""}${r.n} (${r.g}G)`),"もどる"], k=>{
+    if(k===2) return itemShop();
+    const lv = k+1, r = RODS[lv];
+    if(P.rod>=lv) return say(["どうぐや「それより いい さおを もってるじゃないか」"], rodShop);
+    if(P.gold<r.g) return say(["どうぐや「おかねが たりないよ!」"], rodShop);
+    P.gold -= r.g; P.rod = lv; updateStat();
+    say([`${r.n}を かった!`, "(うみや みずべの そばで メニューから「つり」が できる)"], itemShop);
+  }, 30);
+}
+function fishSell(){
+  const n = fishCount();
+  if(!n) return say(["どうぐや「さかなを もってきたら かいとるよ」"], itemShop);
+  const total = Object.values(P.fish).reduce((a,v)=>a+v[1], 0);
+  const lines = Object.entries(P.fish).map(([k,v])=>`${k} ×${v[0]}`);
+  msgwin.textContent = `${lines.join(" / ")}`;
+  openMenu([`ぜんぶ うる (${total}G)`,"やめる"], i=>{
+    if(i!==0) return itemShop();
+    P.gold += total; P.fish = {}; updateStat();
+    say([`どうぐや「いい さかなだね! ${total}ゴールドで かいとるよ」`, `${total}ゴールドを うけとった!`], itemShop);
+  }, 60);
+}
+const FISH_ST = {on:false, water:null, t:0, bite:false, iv:null};
+function fishWaterTile(){   // むいている ほうこうの みずを ゆうせん
+  const dirs = {up:[0,-1], down:[0,1], left:[-1,0], right:[1,0]};
+  const order = [dirs[P.dir]||[0,1], ...Object.values(dirs)];
+  for(const [dx,dy] of order) if(tile(P.x+dx,P.y+dy)==="~") return [dx,dy];
+  return null;
+}
+function drawFishing(){
+  drawField();
+  const w = FISH_ST.water; if(!w) return;
+  const hx = Math.floor(VW/2)*TS, hy = Math.floor(VH/2)*TS;
+  const bx = hx + TS/2 + w[0]*TS*1.6, by = hy + TS/2 + w[1]*TS*1.6 + (w[1]===0 ? 2 : 0);
+  const sink = FISH_ST.bite ? 3 : Math.round(Math.sin(FISH_ST.t*0.35));
+  ctx.strokeStyle = "rgba(255,255,255,.8)"; ctx.lineWidth = 1;   // いと
+  ctx.beginPath(); ctx.moveTo(hx + TS/2 + w[0]*6, hy + 3 + w[1]*4); ctx.quadraticCurveTo((hx+TS/2+bx)/2, Math.min(hy, by)-8, bx, by+sink); ctx.stroke();
+  if(FISH_ST.bite){ ctx.strokeStyle = "rgba(255,255,255,.7)"; ctx.beginPath(); ctx.arc(bx, by+4, 4 + (FISH_ST.t%4), 0, Math.PI*2); ctx.stroke(); }
+  ctx.fillStyle = "#e53935"; ctx.fillRect(bx-2, by-2+sink, 4, 2); ctx.fillStyle = "#fff"; ctx.fillRect(bx-2, by+sink, 4, 2);   // うき
+  if(FISH_ST.bite){ casinoText("!", hx+TS/2, hy-4, "#ffeb3b", 14, "center"); }
+}
+function fishStart(){
+  FISH_ST.water = fishWaterTile();
+  if(!FISH_ST.water) return say(["ちかくに みずが ない。"], fieldMsgEnd);
+  const w = FISH_ST.water; P.dir = w[0]>0 ? "right" : w[0]<0 ? "left" : w[1]>0 ? "down" : "up";
+  state = "fishing"; FISH_ST.on = true; FISH_ST.bite = false; FISH_ST.t = 0;
+  clearInterval(FISH_ST.iv); FISH_ST.iv = setInterval(()=>{ FISH_ST.t++; if(state==="fishing") drawFishing(); }, 90);
+  fishCast();
+}
+function fishEnd(){
+  clearInterval(FISH_ST.iv); FISH_ST.on = false; FISH_ST.bite = false;
+  if(state==="fishing") state = "field";
+  closeMenu(); drawField(); updateStat(); fieldMsgEnd();
+}
+function fishCast(){
+  FISH_ST.bite = false; drawFishing();
+  msgwin.textContent = "ゆうしゃは つりいとを たらした…  うきを じっと みつめている…";
+  if(rnd(100) < 12) return setTimeout(fishMonster, 900 + rnd(900));   // うみから まものが!
+  setTimeout(()=>{
+    if(state!=="fishing") return;
+    FISH_ST.bite = true; drawFishing();
+    msgwin.textContent = "ピクッ!! うきが しずんだ!  いまだ!";
+    let done = false;
+    const limit = P.rod===2 ? 1700 : 1200;
+    openMenu(["ひきあげる!"], ()=>{ if(done) return; done = true; clearTimeout(to); fishCatch(); }, 60);
+    const to = setTimeout(()=>{ if(done) return; done = true; closeMenu(); FISH_ST.bite = false; drawFishing();
+      say(["…あっ! にげられた!"], fishAgain); }, limit);
+  }, 1200 + rnd(2600));
+}
+function pickFish(){
+  const key = P.rod===2 ? "w2" : "w";
+  const sum = FISHES.reduce((a,f)=>a+f[key], 0); let r = Math.random()*sum;
+  for(const f of FISHES){ if((r -= f[key]) <= 0) return f; }
+  return FISHES[0];
+}
+function fishCatch(){
+  FISH_ST.bite = false; drawFishing();
+  const f = pickFish(), cm = f.cm[0] + rnd(f.cm[1]-f.cm[0]+1);
+  if(f.chest){ const g = 200 + rnd(600); P.gold += g; updateStat();
+    return say(["おもい…! なにか ひっかかった!", "たからばこを つりあげた!!", `なかには ${g}ゴールド はいっていた!`], fishAgain); }
+  if(f.junk) return say([`…${f.n}を つりあげた。`, "ゆうしゃは そっと すてた。"], fishAgain);
+  const avg = (f.cm[0]+f.cm[1])/2, price = Math.max(1, Math.round(f.g * cm/avg));
+  const cur = P.fish[f.n] || [0,0]; P.fish[f.n] = [cur[0]+1, cur[1]+price];
+  const big = f.g>=400 ? ["!!! とんでもない おおものだ !!!"] : f.g>=70 ? ["なかなかの おおものだ!"] : [];
+  say([`${f.n}を つりあげた! (${cm}cm)`, ...big, `(うりね ${price}G。どうぐやで うれる)`], fishAgain);
+}
+function fishAgain(){
+  if(state!=="fishing") return;
+  msgwin.textContent = `さかなびく: ${fishCount()}ひき`;
+  openMenu(["もういちど","やめる"], i=> i===0 ? fishCast() : fishEnd(), 60);
+}
+function fishMonster(){
+  if(state!=="fishing") return;
+  FISH_ST.bite = true; drawFishing();
+  const proto = P.lv < 12 ? MONS.find(m=>m.name==="いわガニ") : MONS.find(m=>m.name==="うみのぬし");
+  say(["うきが ぐんぐん ひっぱられる…!", "…ちがう! うみから まものが おそってきた!!"], ()=>{
+    clearInterval(FISH_ST.iv); FISH_ST.on = false; FISH_ST.bite = false;
+    state = "field"; startBattle(proto);
+  });
+}
+
+/* ---------- アキハバラ: ガチャ と ぼったくりコンカフェ ---------- */
+const GACHA_PRIZE = [
+  {w:40,  t:"ハズレ… なぞの キャラの ステッカーだった。", f:()=>{}},
+  {w:30,  t:"やくそうが でてきた!", f:()=>{ P.herbs = Math.min(127, P.herbs+1); }},
+  {w:15,  t:"やくそう 3こ セットが でてきた!", f:()=>{ P.herbs = Math.min(127, P.herbs+3); }},
+  {w:5,   t:"300ゴールド はいっていた!", f:()=>{ P.gold += 300; }},
+  {w:1.2, t:"レアフィギュアだ! かいとりやで 2000ゴールドに なった!", f:()=>{ P.gold += 2000; }},
+  {w:0.3, t:"き… きんいろの カプセル!! でんせつの カードだ! 10000ゴールドで うれた!!", f:()=>{ P.gold += 10000; }},
+];
+function gachaPull(){
+  const sum = GACHA_PRIZE.reduce((a,p)=>a+p.w,0); let r = Math.random()*sum;
+  for(const p of GACHA_PRIZE){ if((r -= p.w) <= 0){ p.f(); return p.t; } }
+  return GACHA_PRIZE[0].t;
+}
+function gachaMenu(){
+  msgwin.textContent = `カプセルトイの きかいだ。 (もちがね ${P.gold}G)`;
+  openMenu(["1かい まわす (100G)","10れん (1000G)","やめる"], i=>{
+    if(i===2) return say(["…また こんど まわそう。"], fieldMsgEnd);
+    const n = i===0 ? 1 : 10;
+    if(P.gold < n*100) return say(["ゴールドが たりない!"], gachaMenu);
+    P.gold -= n*100;
+    const res = []; for(let k=0;k<n;k++) res.push(gachaPull());
+    updateStat();
+    if(n===1) return say(["ガチャ ガチャ… ポン!", res[0]], gachaMenu);
+    const cnt = {}; res.forEach(t=> cnt[t]=(cnt[t]||0)+1);
+    say(["ガチャガチャガチャ…!!", ...Object.entries(cnt).map(([t,c])=> c>1 ? `${t} (×${c})` : t)], gachaMenu);
+  }, 60);
+}
+const CAFE = {fight:false, bill:0};
+function cafeTout(){
+  say(["きゃくひき「おにいさん! ちょっと よっていきませんか?」","きゃくひき「1じかん 1000ゴールド ぽっきり! かわいい こ いますよ♡」"], ()=>{
+    openMenu(["はいる","ことわる"], i=>{
+      if(i===1) return say(["きゃくひき「…ちっ。」"], fieldMsgEnd);
+      cafeEnter();
+    }, 60);
+  });
+}
+function cafeEnter(){
+  CAFE.bill = 0; CAFE.kind = "cafe";
+  const add = []; let chk = 0, drink = 0, champ = 0;
+  say(["カランコロン♪","てんいん「おかえりなさいませ、ゆうしゃさま♡」","てんいん「こちらの せきへ どうぞ〜♡」"], ()=>{
+    const ask = (q, yes, no, next)=>{
+      msgwin.textContent = q;
+      openMenu(["はい","いいえ"], i=>{
+        if(i===0) return say(yes, ()=>next(true));
+        say(no, ()=>next(false));
+      }, 60);
+    };
+    ask("てんいん「いっしょに チェキ とりませんか?♡」",
+      ["パシャッ! ハートの ポーズで チェキを とった。"], ["てんいん「えー… ざんねん…」"], (y)=>{
+      chk = y ? 1 + rnd(2) : rnd(2);   // いいえでも なぜか とられている かも
+      ask("てんいん「わたしも ドリンク いただいて いいですかぁ?♡」",
+        ["てんいん「かんぱーい♡」"], ["てんいん「…もう たのんじゃいました♡」"], (y)=>{
+        drink = y ? 2 + rnd(3) : 1;
+        ask("てんいん「きょうは とくべつに シャンパン いれちゃいます?♡」",
+          ["てんいん「シャンパン いただきましたー!!」","てんいんたち「ありがとうございまーす!!!」"],
+          ["てんいん「えー、ゆうしゃなのに〜?」"], (y)=>{
+          champ = y ? 1 : 0;
+          P.hp = P.maxhp; P.mp = P.maxmp; updateStat();
+          say(["…たのしい じかんは あっという まに すぎた。","ゆうしゃの こころは いやされた。(HP・MP かいふく)"], ()=> cafeBill(chk, drink, champ));
+        });
+      });
+    });
+  });
+}
+function cafeBill(chk, drink, champ){
+  const items = [["テーブルチャージ",1000],[`チェキ ×${chk}`,2000*chk],[`キャストドリンク ×${drink}`,3000*drink]].filter(x=>x[1]>0);
+  if(champ) items.push(["シャンパン「ゴールデン☆きゅん」",30000]);
+  items.push(["ゆうしゃ とくべつりょうきん",10000],["まおうの えいきょうで ぶっかだか",5000]);
+  const sub = items.reduce((a,x)=>a+x[1],0), svc = Math.round(sub*0.4), total = sub + svc;
+  CAFE.bill = total;
+  say(["てんいん「おかいけい こちらに なりまぁす♡」", ...items.map(([n,v])=>`・${n} … ${v}G`), `・サービスりょう 40% … ${svc}G`, `ごうけい ${total}ゴールド!!`, "…1000ゴールド ぽっきり では なかったのか!?"], ()=>{
+    msgwin.textContent = `せいきゅう ${total}G (もちがね ${P.gold}G)`;
+    openMenu(["しはらう","ごねる"], i=>{
+      if(i===0){
+        const pay = Math.min(P.gold, total); P.gold -= pay; updateStat();
+        return say(pay<total ? [`ゆうしゃは ${pay}ゴールド はらった。`, "てんいん「たりない ぶんは… ツケに しときますね♡」", "…にどと こないと ちかった。"] : [`ゆうしゃは ${pay}ゴールド はらった…`, "てんいん「また きてくださいね♡ ゆうしゃさま♡」"], fieldMsgEnd);
+      }
+      say(["ゆうしゃ「こんなの ぼったくりだ!!」","てんいん「…てんちょー♡」","おくから こわもての くろふくたちが あらわれた!!"], ()=>{
+        CAFE.fight = true;
+        const mk = (n)=> ({name:"こわもての くろふく"+n, hp:40+P.lv*9, atk:12+Math.round(P.lv*2.5), def:6+Math.round(P.lv*1.4), exp:20+P.lv*5, g:0, spr:CHR.BOUNCER, bouncer:true, noRun:true});
+        afterWin = cafeWin; startBattleList([mk("A"), mk("B")], ["くろふく「おきゃくさん、こまるんですよねえ…」"]);
+      });
+    }, 60);
+  });
+}
+function cafeWin(){
+  CAFE.fight = false; state = "busy";
+  say(CAFE.kind==="bar" ? ["マスター「ひ… ひぃっ! す、すみませんでした!!」","マスター「お、おだいは けっこうです! にどと きません ように!」","ゆうしゃは みせを でた。"]
+    : ["てんちょう「ひ… ひぃっ! す、すみませんでした!!」","てんちょう「お、おだいは けっこうです! かえって ください!」","ゆうしゃは ただで いやされて みせを でた。"], ()=>{ state = "field"; drawField(); updateStat(); fieldMsgEnd(); });
+}
+function cafeLose(){
+  CAFE.fight = false; afterWin = null;
+  say(["ゆうしゃは ちからつきた……","くろふく「おきゃくさん、おだいは きっちり いただきますよ」", `ゆうしゃは もちがねを ぜんぶ とられて みせから つまみだされた…`], ()=>{
+    P.gold = 0; P.hp = Math.max(1, Math.ceil(P.maxhp*0.2)); P.frozen = false; P.sleep = false;
+    party().forEach(a=>{ if(a.hp<=0) a.hp = 1; });
+    endBattle(false); updateStat();
+  });
+}
+
+/* ---------- カブキチョウの ぼったくりバー ---------- */
+function barCatch(){
+  say(["キャッチ「おにいさん のみ どうっすか!?」","キャッチ「のみほうだい 3000ゴールド ぽっきり! いまなら すぐ はいれますよ!」"], ()=>{
+    openMenu(["ついていく","ことわる"], i=>{
+      if(i===1) return say(["キャッチ「…そっすか。」","(キャッチには ついていかないのが いちばんだ)"], fieldMsgEnd);
+      say(["キャッチに ついて ざつきょビルの かいだんを のぼった…"], ()=> barEnter("catch"));
+    }, 60);
+  });
+}
+function barLure(){
+  say(["おんな「ねえ、おにいさん ひとり?」","おんな「やすくて いい おみせ しってるんだけど… いっしょに いかない?」"], ()=>{
+    openMenu(["ついていく","ことわる"], i=>{
+      if(i===1) return say(["おんな「…つまんないの」","(しらない ひとの『やすい みせ』は あやしい)"], fieldMsgEnd);
+      say(["おんなに うでを くまれて うらどおりの みせに はいった…"], ()=> barEnter("lure"));
+    }, 60);
+  });
+}
+function barEnter(kind){
+  CAFE.bill = 0; CAFE.kind = "bar";
+  const items = [];
+  const ask = (q, yes, no, next)=>{
+    msgwin.textContent = q;
+    openMenu(["はい","いいえ"], i=> say(i===0 ? yes : no, ()=> next(i===0)), 60);
+  };
+  const intro = kind==="lure" ? ["くらい みせない。カウンターには こわもての マスター。","おんな「わたし いつもの のみたーい♡」"]
+              : kind==="catch" ? ["キャッチ「ここっす! じゃ ごゆっくり!」","キャッチは どこかへ きえた。","マスター「…いらっしゃい」"]
+              : ["ネオンの かんばんの バーに はいった。","マスター「…いらっしゃい」"];
+  say(intro, ()=>{
+    if(kind==="lure"){
+      const n = 3 + rnd(3); items.push([`おんなの カクテル ×${n}`, 8000*n]);
+      ask("おんな「ねえ シャンパン タワー やってみたーい♡ いいでしょ?」",
+        ["おんな「やったー!♡」","シャンパンタワーが つみあがっていく…"], ["おんな「えー… けちー」"], (y)=>{
+        if(y) items.push(["シャンパンタワー", 50000]);
+        say(["おんな「ちょっと おてあらい いってくるね♡」","…おんなは もどってこなかった。"], ()=> barBill(kind, items));
+      });
+    } else {
+      items.push([kind==="catch" ? "のみほうだい" : "ビール", 3000]);
+      ask("マスター「おつまみ どうします?」", ["ナッツが ひとさら でてきた。"], ["…なぜか ナッツが でてきた。"], (y)=>{
+        items.push(["ナッツ", 5000]);
+        ask("マスター「いい ウイスキー はいってますけど?」", ["こはくいろの ウイスキーを のんだ。"], ["マスター「…そうですか」"], (y2)=>{
+          if(y2) items.push(["ウイスキー「まおうの なみだ」", 25000]);
+          if(kind==="catch") items.push(["のみほうだい いがいの おさけ", 12000]);
+          say(["…なんだか ねむくなってきた。"], ()=> barBill(kind, items));
+        });
+      });
+    }
+  });
+}
+function barBill(kind, items){
+  items.push(["テーブルチャージ", 8000], ["カブキチョウ りょうきん", 10000], ["ゆうしゃ とくべつりょうきん", 10000]);
+  const sub = items.reduce((a,x)=>a+x[1],0), svc = Math.round(sub*0.5), total = sub + svc;
+  CAFE.bill = total;
+  const warn = kind==="catch" ? "…3000ゴールド ぽっきり では なかったのか!?" : kind==="lure" ? "…はめられた!!" : "…とんでもない きんがくだ!";
+  say(["マスター「おかいけい です」", ...items.map(([n,v])=>`・${n} … ${v}G`), `・サービスりょう 50% … ${svc}G`, `ごうけい ${total}ゴールド!!`, warn], ()=>{
+    msgwin.textContent = `せいきゅう ${total}G (もちがね ${P.gold}G)`;
+    openMenu(["しはらう","ごねる","けいびへいを よぶ"], i=>{
+      if(i===0){
+        const pay = Math.min(P.gold, total); P.gold -= pay; updateStat();
+        return say(pay<total ? [`ゆうしゃは ${pay}ゴールド はらった。`, "マスター「たりない ぶんは… また こんど もらうよ」", "…にどと ついていかないと ちかった。"] : [`ゆうしゃは ${pay}ゴールド はらった…`, "マスター「まいど」"], fieldMsgEnd);
+      }
+      if(i===2){
+        if(rnd(10) < 7){
+          const fair = 3000; const pay = Math.min(P.gold, fair); P.gold -= pay; updateStat();
+          return say(["ゆうしゃは こっそり こうばんへ しらせを とばした…","けいびへい「なにごとだ!!」","マスター「ちっ… せ、せいかくな りょうきんは "+fair+"ゴールド です…」", `ゆうしゃは ${pay}ゴールドだけ はらって みせを でた。`, "けいびへい「キャッチには ついていくなよ!」"], fieldMsgEnd);
+        }
+        say(["ゆうしゃは けいびへいを よぼうとした…","マスター「おっと、そうは させねえよ」"], ()=> barFight());
+        return;
+      }
+      say(["ゆうしゃ「こんなの ぼったくりだ!!」","マスター「…おい、でばんだ」","おくから こわもての くろふくたちが あらわれた!!"], barFight);
+    }, 60);
+  });
+}
+function barFight(){
+  CAFE.fight = true;
+  const n = 2 + (P.lv>=20 ? 1 : 0);
+  const mk = (s)=> ({name:"こわもての くろふく"+s, hp:45+P.lv*9, atk:13+Math.round(P.lv*2.6), def:6+Math.round(P.lv*1.4), exp:25+P.lv*5, g:0, spr:CHR.BOUNCER, bouncer:true, noRun:true});
+  afterWin = cafeWin; startBattleList(["A","B","C"].slice(0,n).map(mk), ["くろふく「おきゃくさん、はらう もんは はらって もらいますよ」"]);
+}
+
 /* ---------- タイトル ---------- */
 function drawTitle(){
   const bg = ctx.createLinearGradient(0,0,0,CH);
@@ -3761,7 +4121,7 @@ function startGame(lv, quiet){
   state="field"; lap=1;
   P.x=3; P.y=3; P.lv=lv||1; P.exp=0; P.gold=20; P.herbs=3;
   if(P.lv>=9999){ P.gold=65535; P.herbs=99; }   // かみ: じゅもんに のこせる さいだいの おかねと やくそう
-  P.wpn=0; P.arm=0; P.ring=false; inDungeon=false; curD=null; inTown=false; curT=null; dng.opened={}; dng.guardDead=false; fst.opened={}; fst.guardDead=false; Q.active={}; Q.prog={}; Q.done={}; ESC.saved=false; DESC.stage=0; for(const k in VISITED) delete VISITED[k]; VISITED.alba=true; afterWin=null; P.trail=[]; PARTY.length=0; ALLIES.forEach(a=>{ a.lv=1; a.exp=0; }); tactic="balance"; shieldT=0; LEG.joined=false; LEG.fd=false; LEG.trial=false; LEG.steps=0; LEG.need=120; LEG.msteps=0; LEG.mneed=100; P.tear=false; LEG.ssteps=0; LEG.sneed=100; P.sis=false; P.coins=0;
+  P.wpn=0; P.arm=0; P.ring=false; inDungeon=false; curD=null; inTown=false; curT=null; dng.opened={}; dng.guardDead=false; fst.opened={}; fst.guardDead=false; Q.active={}; Q.prog={}; Q.done={}; ESC.saved=false; DESC.stage=0; for(const k in VISITED) delete VISITED[k]; VISITED.alba=true; afterWin=null; P.trail=[]; PARTY.length=0; ALLIES.forEach(a=>{ a.lv=1; a.exp=0; }); tactic="balance"; shieldT=0; LEG.joined=false; LEG.fd=false; LEG.trial=false; LEG.steps=0; LEG.need=120; LEG.msteps=0; LEG.mneed=100; P.tear=false; LEG.ssteps=0; LEG.sneed=100; P.sis=false; BOUNTY.cur=null; BOUNTY.board=null; BOUNTY.cleared=0; P.rod=0; P.fish={}; P.coins=0;
   calcStats(false); P.hp=P.maxhp; P.mp=P.maxmp;
   encGuard=3;
   drawField(); updateStat();
@@ -3893,7 +4253,10 @@ function drawDngBg(){
 const KANA = "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわがぎぐげござじずぜぞだぢづでどばびぶべぼ"; // 64文字 = 6ビット
 const CHEST_KEYS = ["1,14","11,10","23,12","1,1","12,1"];
 const FCHEST_KEYS = ["3,3","22,3","21,9","22,1"];
-const SPELL_F   = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1]];
+const SPELL_F   = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1],["rod",2],["ak",1],["kb",1]];
+const SPELL_14I = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1],["rod",2],["ak",1]];   // カブキチョウが できる前
+const SPELL_14H = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1],["rod",2]];   // アキハバラが できる前
+const SPELL_14G = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1]];   // つりが できる前
 const SPELL_14F = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1]];   // シエラの あねが くる前
 const SPELL_14E = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1]];   // シエラの ははおやが くる前
 const SPELL_14D = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1]];   // シエラの ちちおやが くる前
@@ -3917,7 +4280,7 @@ function spellState(){
   let pt = 0; PARTY.forEach(a=>{ pt |= 1<<a.id; });
   const lvs = {}; PARTY.forEach(a=>{ lvs["l"+a.id] = Math.min(a.lv, 127); });
   return { lv:Math.min(P.lv,16383), gold:Math.min(P.gold,65535), herbs:Math.min(P.herbs,127), flags, wpn:P.wpn, arm:P.arm, lap:Math.min(lap-1,15), ff, qd, pt, tw:(VISITED.berna?1:0)|(VISITED.horn?2:0),
-           es:(ESC.saved?1:0)|(Q.active[5]?2:0)|(DESC.stage?4:0)|(Q.active[6]?8:0), lg:LEG.joined?1:0, cs:VISITED.lasbel?1:0, fd:LEG.fd?1:0, md:P.tear?1:0, sd:P.sis?1:0, ...lvs };   // たすけた人: リーナ(たすけた/つれている) ダリア(たすけた/つれている)
+           es:(ESC.saved?1:0)|(Q.active[5]?2:0)|(DESC.stage?4:0)|(Q.active[6]?8:0), lg:LEG.joined?1:0, cs:VISITED.lasbel?1:0, fd:LEG.fd?1:0, md:P.tear?1:0, sd:P.sis?1:0, rod:P.rod||0, ak:VISITED.akiba?1:0, kb:VISITED.kabuki?1:0, ...lvs };   // たすけた人: リーナ(たすけた/つれている) ダリア(たすけた/つれている)
 }
 function spellHash(s, F){   // どのビットが変わっても検査値が変わるよう、かき混ぜる
   let h = 5381;
@@ -3945,7 +4308,7 @@ function encodeSpell(s){
 function decodeSpell(text){
   const t = text.replace(/[\s　]/g,"");
   if(t.length>=13 && t.length<=19){
-    const s = decodeAllyLv(t, SPELL_F) || decodeAllyLv(t, SPELL_14F) || decodeAllyLv(t, SPELL_14E) || decodeAllyLv(t, SPELL_14D) || decodeAllyLv(t, SPELL_14C) || decodeAllyLv(t, SPELL_14B) || decodeAllyLv(t, SPELL_14A) || decodeAllyLv(t, SPELL_13C) || decodeAllyLv(t, SPELL_13B) || decodeAllyLv(t, SPELL_13A); if(s) return s;
+    const s = decodeAllyLv(t, SPELL_F) || decodeAllyLv(t, SPELL_14I) || decodeAllyLv(t, SPELL_14H) || decodeAllyLv(t, SPELL_14G) || decodeAllyLv(t, SPELL_14F) || decodeAllyLv(t, SPELL_14E) || decodeAllyLv(t, SPELL_14D) || decodeAllyLv(t, SPELL_14C) || decodeAllyLv(t, SPELL_14B) || decodeAllyLv(t, SPELL_14A) || decodeAllyLv(t, SPELL_13C) || decodeAllyLv(t, SPELL_13B) || decodeAllyLv(t, SPELL_13A); if(s) return s;
     if(t.length===13){ const o = decodeWith(t, SPELL_13A); if(o){ ALLIES.forEach(a=>{ if(o.pt & (1<<a.id)) o["l"+a.id] = Math.min(o.lv, ALLY_MAXLV); }); return o; } }   // なかまの レベルが できる前の13文字
     return null;
   }
@@ -4007,8 +4370,10 @@ function loadGame(s){
   if((s.es&8) && !Q.done[6]){ Q.active[6] = true; allyFull(DORF_A); }
   if(s.lg){ LEG.joined = true; }
   if(s.cs) VISITED.lasbel = true;
+  if(s.ak) VISITED.akiba = true;
+  if(s.kb) VISITED.kabuki = true;
   if(s.fd){ LEG.fd = true; }
-  P.tear = !!s.md; P.sis = !!s.sd;
+  P.tear = !!s.md; P.sis = !!s.sd; P.rod = Math.min(2, s.rod||0);
   ALLIES.forEach(a=>{ if(s.pt & (1<<a.id)){ a.lv = Math.max(1, Math.min(ALLY_MAXLV, s["l"+a.id] || 1)); a.exp = 0; PARTY.push(a); allyFull(a); } });
   calcStats(false); P.hp=P.maxhp; P.mp=P.maxmp; if(LEG.joined) allyFull(SIERRA_A);
   drawField(); updateStat();
@@ -4046,9 +4411,10 @@ function titleMenu(){
 /* ---------- ぼうけんしゃギルド(アルバの町) ---------- */
 function guildMenu(){
   msgwin.textContent = `ギルドの マスター「ようこそ ぼうけんしゃギルドへ」(なかま ${PARTY.length}/3)`;
-  openMenu(["なかまを さがす","なかまと わかれる","やめる"], i=>{
+  openMenu(["なかまを さがす","なかまと わかれる","とうばつ いらい","やめる"], i=>{
     if(i===0) return guildHire();
     if(i===1) return guildPart();
+    if(i===2) return bountyMenu();
     say(["マスター「いい たびを!」"], fieldMsgEnd);
   }, 60);
 }
@@ -4075,6 +4441,69 @@ function guildPart(){
     const a = PARTY.splice(k,1)[0]; P.trail=[]; updateStat(); drawField();
     say([`${a.name}「また いつでも よんでくれ」`,`${a.name}と わかれた。`], guildMenu);
   }, 30);
+}
+
+/* ---------- ギルドの とうばつ いらい ---------- */
+const BOUNTY = {cur:null, board:null, boardLv:-1, cleared:0};   // cur: うけている いらい(1つだけ)
+const BOUNTY_POOL = ()=> [...MONS, MUMMY, BIGSHROOM, KNIGHT, IMP, BONEDRAGON];
+const WANTED_PRE = ["あかめの","くろずみの","きんぴかの","ひとつめの","ふるきずの","さすらいの"];
+const HABITAT = {"ねむりだけ":"もりの なか","いわガニ":"みずべ","うみのぬし":"みずべ","サボテンへい":"さばく","くろがねのきし":"まおうじょう","まおうのしもべ":"まおうじょう",
+  "ほねのドラゴン":"まおうじょう や きたの やま","さばくのミイラ":"オアシスの ダンジョン","おばけだけ":"もりの ダンジョン","ふぶきりゅう":"ひがしの くにや きたの やま"};
+const RANKS = [[0,"ブロンズ"],[3,"シルバー"],[8,"ゴールド"],[15,"プラチナ"],[30,"レジェンド"]];
+const guildRank = ()=> RANKS.filter(r=> BOUNTY.cleared>=r[0]).pop()[1];
+function makeBoard(){   // いまの レベルに あった いらいを 3つ ならべる
+  const pool = BOUNTY_POOL().filter(m=> m.rec <= P.lv+3).sort((a,b)=> b.rec-a.rec).slice(0,6);
+  if(!pool.length) pool.push(MONS[0]);
+  const pick = ()=> pool[rnd(pool.length)];
+  const kill = [0,1].map(()=>{
+    const m = pick(), n = 3+rnd(4);
+    return {m, n, name:`${m.name} ${n}たい とうばつ`, g:Math.min(9999, m.g*n*2 + P.lv*5*n), exp:m.exp*n*2 + P.lv*4*n};
+  });
+  const w = pick(), pre = WANTED_PRE[rnd(WANTED_PRE.length)];
+  const wanted = {m:w, n:1, wanted:true, wname:pre+w.name, name:`しょうきんくび「${pre+w.name}」`,
+                  g:Math.min(9999, w.g*15 + P.lv*30), exp:w.exp*10 + P.lv*20};
+  BOUNTY.board = [...kill, wanted]; BOUNTY.boardLv = P.lv;
+}
+function wantedProto(b){
+  const m = b.m;
+  return {name:b.wname, hp:Math.max(m.hp*5, 60+P.lv*12), atk:Math.max(Math.round(m.atk*1.3), 10+Math.round(P.lv*2.6)), def:Math.max(Math.round(m.def*1.2), 4+Math.round(P.lv*1.5)),
+          exp:m.exp*2, g:m.g*2, spr:m.spr, mini:true, noClone:true, wanted:true, fire:m.fire, ice:m.ice, spell:m.spell, sp:m.sp, base:b.wname};
+}
+function bountyKill(list){
+  const b = BOUNTY.cur; if(!b || b.ok) return [];
+  list.forEach(e=>{
+    if(b.wanted ? (e.wanted && e.name===b.wname) : (!e.wanted && e.base===b.m.name)) b.prog++;
+  });
+  b.prog = Math.min(b.prog, b.n);
+  if(b.prog >= b.n){ b.ok = true; return [`とうばついらい『${b.name}』を やりとげた!`, "ギルドに ほうこくしよう。"]; }
+  return [];
+}
+function bountyMenu(){
+  const b = BOUNTY.cur;
+  msgwin.textContent = `マスター「いらいの けいじばんだ」 ランク: ${guildRank()} (たっせい ${BOUNTY.cleared}かい)`;
+  if(b){
+    if(b.ok){
+      P.gold += b.g; P.exp += b.exp; BOUNTY.cur = null; BOUNTY.cleared++; BOUNTY.board = null; updateStat();
+      const up = RANKS.find(r=> r[0]===BOUNTY.cleared);
+      return say([`マスター「『${b.name}』… ごくろうだった!」`, `ほうしゅう ${b.g}ゴールドと けいけんち ${b.exp}を もらった!`,
+                  ...(up ? [`ギルドランクが「${up[1]}」に あがった!`] : [])], ()=> checkLevelUp(()=> allyLevelMsg(b.exp, guildMenu)));
+    }
+    msgwin.textContent = `うけている いらい: ${b.name} (${b.wanted ? (b.prog?"たおした":"まだ") : b.prog+"/"+b.n})`;
+    return openMenu(["つづける","いらいを やめる","もどる"], i=>{
+      if(i===1){ BOUNTY.cur = null; return say(["マスター「…まあ むりは するな」","いらいを とりけした。"], guildMenu); }
+      if(i===0) return say([b.wanted ? `マスター「${b.wname}は どこかの そとを うろついている。そとを あるいて さがせ」` : `マスター「${b.m.name}を あと ${b.n-b.prog}たい だ。たのんだぞ」`], fieldMsgEnd);
+      guildMenu();
+    }, 60);
+  }
+  if(!BOUNTY.board || Math.abs(BOUNTY.boardLv-P.lv)>=3) makeBoard();
+  openMenu([...BOUNTY.board.map(x=>`${x.name} ${x.g}G`),"もどる"], k=>{
+    if(k===BOUNTY.board.length) return guildMenu();
+    const x = BOUNTY.board[k];
+    BOUNTY.cur = {...x, prog:0, ok:false};
+    say(x.wanted
+      ? [`マスター「${x.wname}… あばれまわっている しょうきんくびだ」`,"マスター「ふつうの やつより ずっと しぶといぞ。きを つけろ」",`ほうしゅう: ${x.g}ゴールド けいけんち ${x.exp}`,"とうばついらいを うけた!"]
+      : [`マスター「${x.m.name}を ${x.n}たい たおしてきてくれ」`, ...(HABITAT[x.m.name] ? [`マスター「${HABITAT[x.m.name]}で よく みかけるそうだ」`] : []),`ほうしゅう: ${x.g}ゴールド けいけんち ${x.exp}`,"とうばついらいを うけた!"], fieldMsgEnd);
+  }, 20);
 }
 
 /* ---------- 人助け2: さばくで たおれている しょうにん ダリアを オアシスへ ---------- */
@@ -4225,7 +4654,7 @@ function questTalk(i){
   });
 }
 function questKill(list){   // たおした まものを かぞえ、たっせいしたら しらせる
-  const notes = [];
+  const notes = bountyKill(list);
   list.forEach(e=>{
     QUESTS.forEach((q,i)=>{
       if(!Q.active[i] || !q.target || q.target!==e.base) return;
@@ -4274,7 +4703,9 @@ function warpFlash(done){   // しろく ひかって ばめんが きりかわ�
 /* ---------- フィールドメニュー ---------- */
 function fieldMsgEnd(){ msgwin.textContent="　"; }
 function openFieldMenu(){
-  openMenu(["じゅもん","どうぐ","つよさ","さくせん","ちず","クエスト","とじる"], i=>{
+  const canFish = P.rod>0 && !inTown && !inDungeon && nearWater();
+  openMenu(["じゅもん","どうぐ","つよさ","さくせん","ちず","クエスト", ...(canFish ? ["つり"] : []),"とじる"], i=>{
+    if(canFish && i===6) return fishStart();
     if(i===0) return fieldSpellMenu();
     if(i===1) return fieldItemMenu();
     if(i===2) return showStatus();
