@@ -78,7 +78,7 @@
     <div id="cmdwin" class="win"></div>
     <div id="spellbox" class="win" hidden>
       <label for="spellin">ふっかつのじゅもんを いれてください</label>
-      <input id="spellin" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="30" placeholder="ひらがな14〜19もじ">
+      <input id="spellin" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="30" placeholder="ひらがな14〜20もじ">
       <div id="spellerr"></div>
       <div class="row"><button id="spellok" type="button">けってい</button><button id="spellng" type="button">やめる</button></div>
     </div>
@@ -1430,6 +1430,133 @@ BOUNCER:{sc:3,pal:{"K":"#111111","F":"#d9a070","G":"#1a1a1a","g":"#9e9e9e","M":"
 "....KKKK...KKKK.....",
 "....KKKK...KKKK.....",
 ]},
+NPC_LUMINA:{sc:1,pal:{"H":"#ff8ac4","Y":"#ffe066","F":"#ffd9b8","E":"#5b2c83","M":"#e0607e","W":"#ffffff","P":"#ff5fa8","R":"#ff2d6f","S":"#c0c0c0"},rows:[
+"..HHHHHHHH..",
+".HHHHHHHHHHY",
+"HHFFFFFFFFHH",
+"HHFEFFFFEFHH",
+"H.FFFFFFFF.H",
+"H..FFMMFF..H",
+"HWWPPRRPPWWH",
+".FWPPPPPPWF.",
+"..PPPPPPPP.S",
+".WWWWWWWWWWS",
+"WPPPPPPPPPPY",
+"..FF....FF..",
+"..FF....FF..",
+"..WW....WW..",
+".PPP....PPP.",
+]},
+VBAT:{sc:3,pal:{"K":"#2b1636","R":"#ff1744","W":"#ffffff"},rows:[
+"K..................K",
+"KK.......KK.......KK",
+"KKK.....KKKK.....KKK",
+"KKKK...KRKKRK...KKKK",
+"KKKKK..KKKKKK..KKKKK",
+"KKKKKKKKKWKWKKKKKKKK",
+".KKKKKKKKKKKKKKKKKK.",
+"..KK.KKKKKKKKKK.KK..",
+"..K...KKKKKKKK...K..",
+".......K....K.......",
+]},
+VGHOST:{sc:3,pal:{"H":"#3a3a4a","G":"#c7d8f0","K":"#1a1a2e","M":"#7a5fa0","W":"#ffffff","B":"#5e4a8a"},rows:[
+".....HHHHHH.....",
+"....HHHHHHHH....",
+"...HHGGGGGGHH...",
+"...HGGGGGGGGH...",
+"...HGKGGGGKGH...",
+"...HGGGGGGGGH...",
+"...HHGGMMGGHH...",
+"....GWWWWWWG....",
+"...GGWBBBBWGG...",
+"..GGGBBBBBBGGG..",
+"..G.GBBBBBBG.G..",
+"....GBWWWWBG....",
+"....GBBBBBBG....",
+"...GGBBBBBBGG...",
+"...GGBBBBBBGG...",
+"..GGGGBBBBGGGG..",
+"..GG.GGGGGG.GG..",
+".GG..GG..GG..GG.",
+".G...G....G...G.",
+]},
+VAMPIRE:{sc:3,pal:{"K":"#141018","F":"#e8e0f0","R":"#ff1744","W":"#f5f5f5","M":"#7a0a1a","C":"#1a0f1f","r":"#b71c1c","Y":"#ffd54f"},rows:[
+"........KKKKKK........",
+".......KKKKKKKK.......",
+"......KKKKKKKKKK......",
+"......KKFFFFFFKK......",
+".....KKFFFFFFFFKK.....",
+".....KFFRFFFFRFFK.....",
+".....KFFFFFFFFFFK.....",
+"......FFFFFFFFFF......",
+"......FFFWFFWFFF......",
+".......FFMMMMFF.......",
+"..CC....FFFFFF....CC..",
+".CCCC.WWWWWWWWWW.CCCC.",
+"CCCCCCKKKWRRWKKKCCCCCC",
+"CCrrCCKKKWRRWKKKCCrrCC",
+"CCrrrCKKKKWWKKKKCrrrCC",
+"CCrrrCKKKKKKKKKKCrrrCC",
+"CCrrrCFKKKKKKKKFCrrrCC",
+"CCrrrC.KKKKKKKK.CrrrCC",
+"CCrrrC.KKKYYKKK.CrrrCC",
+"CCrrrC.KKKKKKKK.CrrrCC",
+"CCrrrC.KKKKKKKK.CrrrCC",
+"CCrrCC.KKKK.KKK.CCrrCC",
+"CCrCC..KKKK.KKK..CCrCC",
+"CCCC...KKKK.KKK...CCCC",
+"CCC....KKKK.KKK....CCC",
+".C.....KKKK.KKK.....C.",
+"......KKKKK.KKKKK.....",
+"......KKKKK.KKKKK.....",
+]},
+UNAGI:{sc:3,pal:{"K":"#5d4a2a","y":"#f8bbd0","W":"#fff59d","E":"#1a1a1a","p":"#f06292","M":"#3e2a1a","w":"#cfcfcf","G":"#4e5d2a","g":"#a1a86b"},rows:[
+".K...K..................",
+".KK.KK..................",
+".KyKyK..................",
+"KKKKKKK.................",
+"KWKKKWKK................",
+"KEKKKEKK..........GGG...",
+"KKKpKKKKGGGGGGGGGGGgGG..",
+"wKMMKwKGGGGGGGGGGGGGgGGG",
+".KKKKKGGggggggggggggGG.G",
+"..KKKGGgggggggggggggGG..",
+".....GGGGGGGGGGGGGGGG...",
+]},
+NPC_PORURU:{sc:1,pal:{"W":"#f5f5f5","w":"#cfd8dc","K":"#1a1a1a","N":"#37474f","M":"#90a4ae","B":"#1e88e5"},rows:[
+"..WW....WW..",
+".WwW....WwW.",
+".WWWWWWWWWW.",
+"WWWWWWWWWWWW",
+"WWKWWWWWWKWW",
+"WWWWWNNWWWWW",
+"WWWWWMMWWWWW",
+".WWWWWWWWWW.",
+"BBBBBBBBBBBB",
+".WBBWWWWWWW.",
+"WWBBWWWWWWWW",
+"WWWWWWWWWWWW",
+".WWWWWWWWWW.",
+".WWW....WWW.",
+".www....www.",
+]},
+NPC_AIRI:{sc:1,pal:{"F":"#ffd0a0","B":"#1a1a1a","M":"#c0605a","L":"#3e2723","D":"#212121","H":"#f2d16b","A":"#8e24aa","P":"#e1bee7"},rows:[
+"...HHHHHH...",
+"..HHHHHHHH..",
+".HHFFFFFFHH.",
+".HFBFFFFBFH.",
+".HFFFFFFFFH.",
+".HHFFMMFFHH.",
+".H..FFFF..H.",
+"..AAAAAAAA..",
+".AAAAAAAAAA.",
+".FAAPPPPAAF.",
+".F.APPPPA.F.",
+"...AAAAAA...",
+"..AAAAAAAA..",
+"..AAAAAAAA..",
+"...DD..DD...",
+]},
 };
 function tone(hex,f){
   const v=[1,3,5].map(i=>parseInt(hex.substr(i,2),16))
@@ -1536,6 +1663,8 @@ const tCAFE = SP(["wwwwwwwwwwwwwwww", "wPPPPPPPPPPPPPPw", "wPppppppppppppPw", "w
 const tGACHA = SP(["................", "....RRRRRRRR....", "...RRRRRRRRRR...", "...RCCCCCCCCR...", "...RCyCbCgCCR...", "...RCCrCCyCCR...", "...RCgCCbCrCR...", "...RCCCCCCCCR...", "...RRRRRRRRRR...", "...RRRkkRRRRR...", "...RRRkkRRSRR...", "...RRRRRRRSRR...", "...RRRRRRRRRR...", "...RkkkkkkkkR...", "...RRRRRRRRRR...", "................"],{".":"#5a5560",R:"#1e88e5",C:"#e3f2fd",y:"#fdd835",b:"#42a5f5",g:"#66bb6a",r:"#ef5350",k:"#0d2a4a",S:"#cfd8dc"});   // カプセルトイ
 const tBAR = SP(["wwwwwwwwwwwwwwww", "wRRRRRRRRRRRRRRw", "wRkkkkkkkkkkkkRw", "wRkYYYYYYYYYkkRw", "wRkkYYYYYYYkkkRw", "wRkkkYYYYYkkkkRw", "wRkkkkYYYkkkkkRw", "wRkkkkkYkkkkkkRw", "wRkkkkkYkkkkkkRw", "wRkkkkYYYkkkkkRw", "wRRRRRRRRRRRRRRw", "wwwwwwwwwwwwwwww", "wwwwddddddddwwww", "wwwwddddddddwwww", "wwwwddddddddwwww", "bbbbddddddddbbbb"],{w:"#2a1a1a",R:"#ff1744",k:"#120808",Y:"#ffd740",d:"#1a0d0d",b:"#0d0606"});   // バーの かんばん
 const tKOBAN = SP(["wwwwwwwwwwwwwwww", "wBBBBBBBBBBBBBBw", "wBWWWWWWWWWWWWBw", "wBWBBWWBBWWBBWBw", "wBWBBWWBBWWBBWBw", "wBWWWWWWWWWWWWBw", "wBBBBBBBBBBBBBBw", "wwwwwwwRRwwwwwww", "wwwwwwwRRwwwwwww", "wwwwwwwwwwwwwwww", "wwwwwwwwwwwwwwww", "wwwwwwwwwwwwwwww", "wwwwddddddddwwww", "wwwwddddddddwwww", "wwwwddddddddwwww", "bbbbddddddddbbbb"],{w:"#e0e0e0",B:"#1a237e",W:"#e3f2fd",R:"#e53935",d:"#455a64",b:"#263238"});   // こうばん
+const tMANSION = SP(["FFFFFFFkFFFFFFFF", "FFFFFFkPkFFFFFFF", "FFkFFkPPPkFFkFFF", "FkPkkPPPPPkkPkFF", "FkPPPPPPPPPPPkFF", "FkSSSSSSSSSSSkFF", "FkSYSSSkSSSYSkFF", "FkSYSSkkkSSYSkFF", "FkSSSSkkkSSSSkFF", "FkSYSSkkkSSYSkFF", "FkSYSSkkkSSYSkFF", "FkSSSSkkkSSSSkFF", "FkkkkkkkkkkkkkFF", "FFFFFFFFFFFFFFFF", "FFFFFFFFFFFFFFFF", "FFFFFFFFFFFFFFFF"],{F:"#1b5e20",k:"#0d0a12",P:"#3a2650",S:"#4a4458",Y:"#ffd54f"});   // バンパイアの やかた(そと)
+const tCOFFIN = SP(["RRRRRRRRRRRRRRRR", "RRRRRkkkkkkRRRRR", "RRRRkWWWWWWkRRRR", "RRRkWwwwwwwWkRRR", "RRRkWwwYYwwWkRRR", "RRkWwwwYYwwwWkRR", "RRkWwYYYYYYwWkRR", "RRkWwYYYYYYwWkRR", "RRkWwwwYYwwwWkRR", "RRkWwwwYYwwwWkRR", "RRRkWwwYYwwWkRRR", "RRRkWwwwwwwWkRRR", "RRRRkWwwwwWkRRRR", "RRRRRkWWWWkRRRRR", "RRRRRRkkkkRRRRRR", "RRRRRRRRRRRRRRRR"],{R:"#8e1b1b",k:"#0d0a12",W:"#3e2723",w:"#5d4037",Y:"#c9a227"});   // ひつぎ
 const recolor = (t,p)=> SP(t.rows, Object.assign({}, t.pal, p));
 const FFLOOR = {f:"#3a2f1e", g:"#4a3c27"};
 const FTILES = {"#":tFWALL, ",":recolor(tFLOOR,FFLOOR), "<":recolor(tSTAIR,{f:"#3a2f1e",L:"#a5d6a7",l:"#558b2f"}),
@@ -1560,7 +1689,7 @@ const CTILES = {"#":recolor(tWALL,{b:"#3a2f4a",B:"#2a2238",k:"#120e1a"}), ",":re
 const tTGUILD = SP(["bbbbbbbbbbbbbbbb", "bwwwwwwwwwwwwwwb", "bwnnnnnnnnnnnnwb", "bwnyyyyyyyyyynwb", "bwnyyqqqqqqyynwb", "bwnyyqRRRRqyynwb", "bwnyyqRyyRqyynwb", "bwnyyqRRRRqyynwb", "bwnyyyqRRqyyynwb", "bwnyyyyqqyyyynwb", "bwnnnnnnnnnnnnwb", "bwwwwwwwwwwwwwwb", "bwwwwddddwwwwwwb", "bwwwwddddwwwwwwb", "bwwwwddddwwwwwwb", "bbbbbddddbbbbbbb"],{"b":"#6d4c41","w":"#efe3c8","n":"#4e342e","y":"#ffe082","d":"#5d4037","q":"#37474f","R":"#1565c0"});
 const PTILES = {"#":recolor(tMTN,{g:"#3b3f46",m:"#6d6a75",M:"#4e4b55",W:"#eeeeee"}), ",":recolor(tFLOOR,{f:"#5a5560",g:"#6d6873"}),
   "K":recolor(tFLOOR,{f:"#5a5560",g:"#6d6873"}), "<":recolor(tSTAIR,{f:"#5a5560",L:"#e0e0e0",l:"#9e9e9e"})};   // でんせつの やま
-const TILES = {"L":tCAVE,"b":tLBRIDGE,"U":tHOLLOW,".":tGRASS,"F":tFOREST,"M":tMTN,"~":tWATER,"D":tSAND,"B":tBRIDGE,"T":tTOWN,"C":tCASTLE,
+const TILES = {"h":tMANSION,"L":tCAVE,"b":tLBRIDGE,"U":tHOLLOW,".":tGRASS,"F":tFOREST,"M":tMTN,"~":tWATER,"D":tSAND,"B":tBRIDGE,"T":tTOWN,"C":tCASTLE,
   "#":tWALL,",":tFLOOR,"<":tSTAIR,"$":tCHEST,"c":tCHESTO,"G":tGUARD,"E":tENT,"o":tPOND,"p":tPALM};
 
 /* ---------- ワールドマップ ---------- */
@@ -1590,7 +1719,7 @@ const MAPSRC = [
 "M.....FFF...........BB................~~~~~~.........~~~~~~~~~~~...................M",
 "M...MMM.............~~..DDDDDDD.......~~~~~~.........~~~~~~~~~~~...................M",
 "M..MMMM......FFF....~~.DDDDDDDDD...M..~~~~~~.......F~~~~~~~~~~~~MM..MM.............M",
-"M..MMM......FFFF....~~.DDDD.DDDD...M..~~~~~~.......F.~~~~~~~~~~~MM..MM.............M",
+"M..MMM......FhFF....~~.DDDD.DDDD...M..~~~~~~.......F.~~~~~~~~~~~MM..MM.............M",
 "M...........FFFF....~~.DDDDDDDDD.......~~~~..........~~~~~~~~~~~MM..MM....FFFFFF...M",
 "M...........FFF.....~~..DDDDDDD......................~~~~~~~~~~~MM..MM...FFFFFFFF..M",
 "M.......T...........~~...........................DDDD.~~~~~~~~~~.........FFF.FFFF..M",
@@ -1705,6 +1834,7 @@ const CDNG = [
 "############<############",
 "#########################"];
 const PDNG = ["###############", "######,K,######", "#####,,,,,#####", "#####,,S,,#####", "######,,,######", "#######,#######", "##,,,,,,#######", "##,######,,,,##", "##,,,,###,##,##", "#####,###,##,##", "#####,,,,,##,##", "##########,,,##", "##########,####", "######,,,,,####", "######,########", "######<########", "###############"];
+const MDNG = ["###################", "#,,,,#,,,K,,,#,,$,#", "#,,,,#,,rrr,,#,,,,#", "#,,,,#,,rrr,,#,,,,#", "##,###,,rrr,,###,##", "#,,,,,,,rrr,,,,,,,#", "#,####,#rrr#,####,#", "#,#$,,,#rrr#,,,,#,#", "#,#,####rrr####,#,#", "#,#,,,,,rrr,,,,,#,#", "#,###############,#", "#,,,,,,,rrr,,,,,,,#", "########rrr########", "#,,,,,,,rrr,,,,,,,#", "#,,,,,,,rrr,,,,,,,#", "#,,,,,,,,<,,,,,,,,#", "###################"];
 const DUNG = {
   sand:   { map:DNG,  ent:DENT, start:{x:12,y:16}, st:dng, chests:CHESTS, theme:"sand",
             enterMsg:["オアシスの ほとりに ちかへの かいだんが ある…","ゆうしゃは すなのめいきゅうへ おりていった。"],
@@ -1713,6 +1843,8 @@ const DUNG = {
             winN:"ばんにんたちは すなに かえっていった… おくへの みちが ひらけた!" },
   castle: { map:CDNG, ent:{x:30,y:12}, start:{x:12,y:18}, st:{opened:{}, guardDead:false}, chests:{}, theme:"castle", tiles:CTILES,
             enterMsg:["魔王城の もんが ぎぎぎ…と ひらいた。","まがまがしい けはいが ただよっている…"] },
+  mansion:{ map:MDNG, ent:{x:13,y:25}, start:{x:9,y:14}, st:{opened:{}, guardDead:false}, chests:{"3,7":{t:"herb",n:10}, "16,1":{t:"gold",n:3000}}, theme:"mansion", tiles:null,
+            enterMsg:["ギィィ…… おもい とびらが ひとりでに ひらいた。","やかたの なかは つめたく しずまりかえっている…","どこからか ピアノの おとが きこえる…"] },
   peak:   { map:PDNG, ent:{x:69,y:6}, start:{x:6,y:14}, st:{opened:{}, guardDead:false}, chests:{}, theme:"peak", tiles:PTILES,
             enterMsg:["やまの ほらあなを ぬけると けわしい やまみちに でた。","いただきから おそろしい けはいが ただよってくる…"] },
   forest: { map:FDNG, ent:{x:42,y:6}, start:{x:11,y:15}, st:fst, chests:FCHESTS, theme:"forest", tiles:FTILES,
@@ -1727,6 +1859,7 @@ function dtile(x,y){
   const t = M[y][x];
   if(t==="G" && s.guardDead) return ",";
   if(t==="$" && s.opened[x+","+y]) return "c";
+  if(t==="K" && curD===DUNG.mansion) return VAMP.dead ? "r" : "K";
   if(t==="K" && LEG.joined) return ",";
   return t;
 }
@@ -1785,11 +1918,11 @@ TOWNS.kabuki = { name:"カブキチョウ", world:{x:8,y:28}, inn:40, map:["tttt
         "5":{look:"NPC_MAN", role:"barCatch"}, "6":{look:"NPC_WOMAN", role:"barLure"},
         "7":{look:"NPC_SWORD", talk:["けいびへい「ここは こうばんだ」","けいびへい「キャッチに ついていくのは きけんだぞ。","  とくに しらない ひとに『やすい みせ しってる』と","  さそわれたら まず うたがえ」","けいびへい「ぼったくられたら『けいびへいを よぶ』んだ。かけつけるぞ」"]},
         "8":{look:"NPC_MAN", talk:["「ここは ねむらない まち カブキチョウ」","「ネオンは きれいだけど よるの さそいには きを つけな」"]},
-        "9":{look:"NPC_OLD", talk:["「むかしは この あたりも のどかな はらっぱ だったんじゃが…」"]} } };
-TOWNS.akiba = { name:"アキハバラ", world:{x:70,y:41}, inn:30, map:["ttttttttttttttttttttt", "t.RRR..RRR...RRRRR..t", "t.WIW..WHW...WWkWW..t", "t..1....3....5......t", "t,,,,,,,,,,,,,,,,,,,t", "t.RRR...f.f.f...RRR.t", "t.WAW...........WXW.t", "t..2.....7.......4..t", "t...................t", "t...8.........9.....t", "t.........,.........t", "tttttttttt>tttttttttt"],
+        "9":{look:"NPC_OLD", talk:["「むかしは この あたりも のどかな はらっぱ だったんじゃが…」","「ひがしの もりの なかに ふるい やかたが あってな」","「よなよな うつくしい おとこが ひとの ちを すいに でてくるそうじゃ…」"]} } };
+TOWNS.akiba = { name:"アキハバラ", world:{x:70,y:41}, inn:30, map:["ttttttttttttttttttttt", "t.RRR..RRR...RRRRR..t", "t.WIW..WHW...WWkWW..t", "t..1....3....5......t", "t,,,,,,,,,,,,,,,,,,,t", "t.RRR...f.f.f...RRR.t", "t.WAW...........WXW.t", "t..2.....7.......4..t", "t...................t", "t...8......6..9.....t", "t.........,.........t", "tttttttttt>tttttttttt"],
   tiles:Object.assign(townTiles(recolor(tTROOFR,{R:"#ff4fa3",r:"#b0307a",L:"#ffd1ea",k:"#4a1030"})), {k:tCAFE, f:tGACHA}),
   npc:{ "1":{look:"NPC_INN", role:"inn"}, "2":{look:"NPC_SMITH", role:"arms"}, "3":{look:"NPC_SHOP", role:"item"}, "4":{look:"NPC_PRIEST", role:"church"},
-        "5":{look:"NPC_WOMAN", role:"cafe"},
+        "5":{look:"NPC_WOMAN", role:"cafe"}, "6":{look:"NPC_PORURU", role:"poruru"},
         "7":{look:"NPC_MAN", talk:["「デュフフ… ここは でんきと ゆめの まち アキハバラですぞ」","「ふっかつのじゅもんを ノートに かきうつすのが","  せっしゃの まいにちの たのしみでござる」"]},
         "8":{look:"NPC_OLD", talk:["「コンカフェの きゃくひきには ついていっちゃ いかん」","「…わしは もう 3かい ひっかかった」","「にしの はずれの カブキチョウは もっと こわいぞ…」"]},
         "9":{look:"NPC_MAN", talk:["「ガチャは ゆうしゃの たしなみ!」","「でんせつの カードが でるまで まわすのが ほんとうの ゆうき!」"]} } };
@@ -1802,6 +1935,8 @@ TOWNS.lasbel = { name:"ラスベルの町", world:{x:80,y:47}, inn:40, map:["ttt
         "2":{look:"NPC_SWORD", role:"adv"},
         "9":{look:"NPC_OLD", talk:["「けいばじょうへ ようこそ。うまは 6とう だてじゃ」","「にげ・せんこう・さし・おいこみ。","  あしの つかいかたで てんかいが かわるぞ」","「オッズが ひくい うまほど よく かつ。","  でも あなうまが くると きもちいいぞい!」"]},
         "6":{look:"NPC_MAN", talk:["「ようこそ ねむらない まち ラスベルへ!」","「コインは ふっかつのじゅもんに のこらないから","  かえる まえに けいひんと こうかんしておきな」"]} } };
+DUNG.mansion.tiles = {"#":recolor(tWALL,{b:"#4a2030",B:"#33141f",k:"#14060b"}), ",":recolor(tFLOOR,{f:"#2b1f24", g:"#3a2a31"}), r:CTILES.r, "<":CTILES["<"], K:tCOFFIN};
+const VAMP = {dead:false};
 PTILES.S = recolor(CTILES.S, {f:"#5a5560"});
 const LEG = {joined:false, fd:false, trial:false, steps:0, need:120, msteps:0, mneed:100, ssteps:0, sneed:100};   // fd: ちちおやに みとめられた / P.tear: ははおやに みとめられた   // fd: ちちおやに みとめられた   // でんせつの りゅう(シエラ)が なかまに なったか
 const PEAK_K = {x:7, y:1};
@@ -1849,11 +1984,16 @@ const LINA_A = {id:9, name:"リーナ", job:"むらむすめ", look:"NPC_LINA", 
 const PARTY = [];   // やとっている なかま(さいだい3にん)
 const DORF_A = {id:8, name:"ダリア", job:"しょうにん", look:"NPC_DORF", hp:0, mp:0, get lv(){ return P.lv; },
    maxhp:()=>35+P.lv*6, maxmp:()=>0, atk:()=>8+P.lv*2, def:()=>5+P.lv};
+const AIRI_A = {id:5, name:"アイリ", job:"まちむすめ", look:"NPC_AIRI", hp:0, mp:0, get lv(){ return P.lv; },
+   maxhp:()=>30+P.lv*5, maxmp:()=>0, atk:()=>6+P.lv*2, def:()=>4+P.lv};
 const SIERRA_A = {id:7, name:"シエラ", job:"りゅう", look:"NPC_SIERRA", hp:0, mp:0, get lv(){ return P.lv; },   // でんせつの りゅうが ひとの すがたを とった
    maxhp:()=>Math.round((200+P.lv*15)*sierraMul()), maxmp:()=>Math.round((100+P.lv*5)*sierraMul()),
    atk:()=>Math.round((60+P.lv*4)*sierraMul()), def:()=>Math.round((40+P.lv*3)*sierraMul())};   // ちち: 1.25ばい / はは: 1.4ばい
 const sierraMul = ()=> P.tear ? 1.4 : LEG.fd ? 1.25 : 1;   // ちちおやに みとめられると 1.25ばい
-const party = ()=> LEG.trial==="sister" ? [] : [...PARTY, ...(LEG.joined && LEG.trial!=="father" ? [SIERRA_A] : []), ...(Q.active[5] ? [LINA_A] : []), ...(Q.active[6] ? [DORF_A] : [])];
+const MG = {joined:false, guest:false, seen:0};   // まほうしょうじょ ルミナ
+const LUMI_A = {id:6, name:"ルミナ", job:"まほうしょうじょ", look:"NPC_LUMINA", hp:0, mp:0, get lv(){ return P.lv; },
+   maxhp:()=>120+P.lv*9, maxmp:()=>80+P.lv*5, atk:()=>30+Math.round(P.lv*2.6), def:()=>20+Math.round(P.lv*1.8)};
+const party = ()=> LEG.trial==="sister" ? [] : [...PARTY, ...(LEG.joined && LEG.trial!=="father" ? [SIERRA_A] : []), ...((MG.joined||MG.guest) ? [LUMI_A] : []), ...(Q.active[5] ? [LINA_A] : []), ...(Q.active[6] ? [DORF_A] : []), ...(Q.active[8] ? [AIRI_A] : [])];
 const linaIn = ()=> !!Q.active[5];
 function allyFull(a){ a.hp = a.maxhp(); a.mp = a.maxmp(); }
 function healParty(){ party().forEach(allyFull); }
@@ -1861,8 +2001,10 @@ const linaHere = (x,y)=> x===LINA.x && y===LINA.y && !Q.active[5] && !Q.done[5];
 const DORF = {x:27, y:25};   // まおうじょうの みなみの さばくで たおれている しょうにん(ダリア)
 const DESC = {stage:0};       // 0: たおれている 1: まものを おいはらった(つれていける)
 const dorfHere = (x,y)=> x===DORF.x && y===DORF.y && !Q.active[6] && !Q.done[6];
-const tile = (x,y)=> (!inTown && !inDungeon && linaHere(x,y)) ? "V" : (!inTown && !inDungeon && dorfHere(x,y)) ? "Y" : inTown ? ttile(x,y) : inDungeon ? dtile(x,y) : ((x<0||y<0||x>=MW||y>=MH) ? "M" : MAPSRC[y][x]);
-const walkable = t => !("M~#op$cGtRWIAHXZiVQYKJPNfkg".includes(t)) && !(t>="0" && t<="9");
+const AIRI = {x:6, y:5, stage:0};   // アルバの ちかくで たおれている おんな / stage 0:たおれている 1:たすけた 2:つれていった(おわり)
+const airiHere = (x,y)=> x===AIRI.x && y===AIRI.y && AIRI.stage<2 && !Q.active[8];
+const tile = (x,y)=> (!inTown && !inDungeon && airiHere(x,y)) ? "w" : (!inTown && !inDungeon && linaHere(x,y)) ? "V" : (!inTown && !inDungeon && dorfHere(x,y)) ? "Y" : inTown ? ttile(x,y) : inDungeon ? dtile(x,y) : ((x<0||y<0||x>=MW||y>=MH) ? "M" : MAPSRC[y][x]);
+const walkable = t => !("M~#op$cGtRWIAHXZiVQYKJPNfkgw".includes(t)) && !(t>="0" && t<="9");
 
 /* ---------- そうび ---------- */
 const WEAPONS = [{n:"なし",v:0},{n:"どうのつるぎ",v:4,g:60},{n:"てつのつるぎ",v:8,g:180},{n:"はがねのつるぎ",v:12,g:450},
@@ -1870,7 +2012,7 @@ const WEAPONS = [{n:"なし",v:0},{n:"どうのつるぎ",v:4,g:60},{n:"てつ�
                  {n:"はやぶさのけん",v:12,all:true},
                  {n:"ほしくずのつるぎ",v:26}];   // ほしくずの そうびは カジノの けいひん   // g のないものは店では売っていない。all: いちどに てき ぜんたいを きる
 const ARMORS  = [{n:"なし",v:0},{n:"かわのよろい",v:3,g:50},{n:"てつのよろい",v:7,g:220},{n:"はがねのよろい",v:11,g:520},
-                 {n:"せいれいのよろい",v:15}, {n:"ほしくずのよろい",v:20}, {n:"りゅうていのよろい",v:30}];   // せいれいのよろいは こだまのもりの たからばこだけ
+                 {n:"せいれいのよろい",v:15}, {n:"ほしくずのよろい",v:20}, {n:"りゅうていのよろい",v:30}, {n:"しんそのマント",v:26}];   // マント: こうげきで HPを すう   // せいれいのよろいは こだまのもりの たからばこだけ
 
 /* ---------- プレイヤー ---------- */
 const P = {
@@ -1923,7 +2065,7 @@ const HENTAI = {name:"へんたい", hp:22, atk:12, def:8, exp:25, g:55, spr:sHE
 function ojisanProto(){   // なべを かぶった なぞの おじさん(どこにでも まれに あらわれる)
   return {name:"なべかぶりおじさん", hp:20+P.lv*4, atk:6+P.lv, def:2+P.lv, exp:10+P.lv*2, g:Math.min(9999, 100+P.lv*20), spr:CHR.OJISAN, ojisan:true};
 }
-const INRAN = {name:"いんらん", hp:26, atk:14, def:9, exp:30, g:65, spr:sINRAN, inran:true};
+const INRAN = {name:"いんらん", hp:26, atk:14, def:9, exp:300, g:2000, spr:sINRAN, inran:true};   // ごくレアなので ほうびも おおめ
 const MUMMY = {name:"さばくのミイラ", hp:48, atk:24, def:11, exp:36, g:30, spr:CHR.MUMMY};
 const BIGSHROOM = {name:"おばけだけ", hp:70, atk:30, def:14, exp:72, g:60, spr:CHR.BIGSHROOM, rec:12, sp:"spore"};
 const KNIGHT = {name:"くろがねのきし", hp:110, atk:40, def:30, exp:160, g:120, spr:CHR.KNIGHT, rec:13, sp:"slash"};   // 魔王城だけの まもの
@@ -2038,6 +2180,14 @@ function drawField(){
         ctx.fillStyle="#fff"; ctx.fillRect(tx*TS+12, ty*TS-6, 4, 7); ctx.fillStyle="#1e88e5"; ctx.fillRect(tx*TS+13, ty*TS-5, 2, 3); ctx.fillRect(tx*TS+13, ty*TS-1, 2, 1);
       } else drawChar(s, tx*TS+(TS-s.w)/2, ty*TS+TS-s.h, 1);
     }
+    if(t==="w"){   // アイリ: はじめは たおれている
+      drawSprite(tGRASS, tx*TS, ty*TS, 1);
+      const s = CHR.NPC_AIRI;
+      if(AIRI.stage===0){
+        ctx.save(); ctx.translate(tx*TS+1, ty*TS+TS-1); ctx.rotate(-Math.PI/2); ctx.drawImage(s.cv, 0, 0, s.w, s.h); ctx.restore();
+        ctx.fillStyle="#fff"; ctx.fillRect(tx*TS+12, ty*TS-6, 4, 7); ctx.fillStyle="#8e24aa"; ctx.fillRect(tx*TS+13, ty*TS-5, 2, 3); ctx.fillRect(tx*TS+13, ty*TS-1, 2, 1);
+      } else drawChar(s, tx*TS+(TS-s.w)/2, ty*TS+TS-s.h, 1);
+    }
     if(t==="V"){
       drawSprite(tFOREST, tx*TS, ty*TS, 1);
       const s = CHR.NPC_LINA; drawChar(s, tx*TS+(TS-s.w)/2, ty*TS+TS-s.h, 1);
@@ -2089,7 +2239,7 @@ function drawBattle(){
   // 敵の足元の石舞台
   ctx.fillStyle="#241e45"; ctx.fillRect(58,126,124,6);
   ctx.fillStyle="#352c60"; ctx.fillRect(62,126,116,2);
-  if(inDungeon) ({forest:drawForestBg, castle:drawCastleBg, peak:drawPeakBg}[curD.theme] || drawDngBg)();
+  if(inDungeon) ({forest:drawForestBg, castle:drawCastleBg, peak:drawPeakBg, mansion:drawMansionBg}[curD.theme] || drawDngBg)();
   const multi = enemies.length>1;
   if(isHorde()) drawHorde();
   else enemies.forEach(e=>{
@@ -2210,6 +2360,7 @@ function tryMove(dx,dy,dir){
   const nx=P.x+dx, ny=P.y+dy, t=tile(nx,ny);
   if(t==="V"){ drawField(); return linaEvent(); }
   if(t==="Y"){ drawField(); return dorfEvent(); }
+  if(t==="w"){ drawField(); return airiEvent(); }
   if(inTown){
     if(t>="0" && t<="9"){ drawField(); return talkNPC(curT.npc[t]); }
     if(SIGNS[t]){ drawField(); return say([SIGNS[t]], fieldMsgEnd); }
@@ -2223,7 +2374,7 @@ function tryMove(dx,dy,dir){
   }
   if(inDungeon){
     if(t==="Z"){ drawField(); return enterCastle(); }
-    if(t==="K"){ drawField(); return legendEvent(); }
+    if(t==="K"){ drawField(); return curD===DUNG.mansion ? vampEvent() : legendEvent(); }
     if(t==="$"){ drawField(); return openChest(nx,ny); }
     if(t==="c"){ drawField(); return say(["たからばこは からっぽだ。"], fieldMsgEnd); }
     if(t==="G"){
@@ -2244,9 +2395,11 @@ function tryMove(dx,dy,dir){
   if(t==="E") return enterDungeon(DUNG.sand);
   if(t==="U") return enterDungeon(DUNG.forest);
   if(t==="L") return enterDungeon(DUNG.peak);
+  if(t==="h") return enterDungeon(DUNG.mansion);
   if(t==="<") return exitDungeon();
   if(Q.active[6] && !inTown && !inDungeon && Math.abs(P.x-DENT.x)<=2 && Math.abs(P.y-DENT.y)<=2) return dorfArrive();
   if(inTown){ if(t===">") exitTown(); return; }   // 町の なかでは まものは でない
+  if(!inDungeon && rnd(300)===0) return poruruField();   // ゆるクマ ポルルが ころがってくる
   if(LEG.joined && !LEG.fd && !inDungeon && ++LEG.steps >= LEG.need) return fatherEvent();   // シエラの ちちおやが とんでくる
   if(LEG.joined && LEG.fd && !P.tear && !inDungeon && ++LEG.msteps >= LEG.mneed) return motherEvent();   // つぎは ははおや
   if(LEG.joined && P.tear && !P.sis && !inDungeon && ++LEG.ssteps >= LEG.sneed) return sisterEvent();   // さいごに あね
@@ -2291,6 +2444,7 @@ function talkNPC(n){
   if(n.role==="coin") return coinShop();
   if(n.role==="adv") return advEncounter();
   if(n.role==="cafe") return cafeTout();
+  if(n.role==="poruru") return poruruTalk();
   if(n.role==="barCatch") return barCatch();
   if(n.role==="barLure") return barLure();
   if(n.role==="prize") return prizeShop();
@@ -2350,16 +2504,19 @@ function enterCastle(){
 /* ---------- 戦闘 ---------- */
 function pickEnemy(){
   if(BOUNTY.cur && BOUNTY.cur.wanted && !BOUNTY.cur.ok && rnd(5)===0 && !(inDungeon && curD===DUNG.castle)) return wantedProto(BOUNTY.cur);   // しょうきんくび
-  if(rnd(40)===0 && !(inDungeon && curD===DUNG.castle)) return ojisanProto();   // なべかぶりおじさん
+  if(rnd(500)===0 && !(inDungeon && curD===DUNG.castle)) return INRAN;   // いんらんは ごくレア(1/500)
+  if(rnd(40)===0 && !(inDungeon && curD===DUNG.castle)) return ojisanProto();
+  if(!inDungeon && !inTown && nearWater() && rnd(20)===0) return unagiProto();   // みずべに ウナギネコ   // なべかぶりおじさん
   if(inDungeon){
+    if(curD===DUNG.mansion){ const mp = [VBAT, VBAT, VGHOST, VGHOST, MUMMY]; return mp[rnd(mp.length)]; }
     if(curD===DUNG.peak){ const pp = [MONS.find(m=>m.name==="ふぶきりゅう"), BONEDRAGON, MONS.find(m=>m.name==="デスドラゴン")]; return pp[rnd(pp.length)]; }
     if(curD===DUNG.castle){ const cp = [KNIGHT, KNIGHT, IMP, IMP, BONEDRAGON]; return cp[rnd(cp.length)]; }
-    if(rnd(12)===0) return rnd(2)===0 ? HENTAI : INRAN;
+    if(rnd(24)===0) return HENTAI;
     const dp = curD===DUNG.forest ? [BIGSHROOM, BIGSHROOM, MONS.find(m=>m.sp==="lamp"), MONS[4]]
                                   : [MONS[2], MONS[3], MUMMY, MUMMY];
     return dp[rnd(dp.length)];
   }
-  if(rnd(8)===0) return rnd(2)===0 ? HENTAI : INRAN; // レア枠
+  if(rnd(16)===0) return HENTAI; // レア枠
   const d = Math.abs(P.x-3)+Math.abs(P.y-2);
   let zone = d<17 ? 0 : d<29 ? 1 : 2;
   if(zone===2 && (P.x>=36 || P.y>=30)) zone = 3;   // 広げた東と南の国だけ ふぶきりゅうが すむ
@@ -2410,16 +2567,18 @@ function startBattle(proto, force){
   const appear = enemy.hentai
     ? ["へんたいが あらわれた!","へんたいは モジモジしながら ちかづいてくる…!"]
     : enemy.inran
-    ? ["いんらんが あらわれた!","あまい かおりが ただよってくる…!"]
+    ? ["!? ごくレアの いんらんが あらわれた!!","あまい かおりが ただよってくる…!"]
     : enemy.ojisan
     ? ["なべかぶりおじさんが あらわれた!","おじさん「やあ! いい てんきだねえ」"]
+    : enemy.unagi
+    ? ["ウナギネコが あらわれた!","ウナギネコ「ニャロ〜ン…」"]
     : enemy.wanted
     ? [`しょうきんくび ${enemy.name}が あらわれた!!`,"ただならぬ けはいを かんじる…!"]
     : (n>1 && proto.boss) ? [`${proto.name}が あらわれた!`, `${proto.name}は ぶんしんした!! (${n}たい)`]
     : (n>1 && proto.mini) ? [`${proto.name}が ${n}たい あらわれた!`]
     : n>1 ? [`${proto.name}が ${n}ひき あらわれた!`]
     : [`${enemy.name}が あらわれた!`];
-  say(appear, playerCommand);
+  say([...appear, ...lumiArrive()], playerCommand);
 }
 function playerCommand(){
   if(state!=="battle") return;
@@ -2481,12 +2640,14 @@ function doAttackAll(){
   const al = alive(), crit = rnd(16)===0, lines = [`ゆうしゃの こうげき!` + (crit?"\nかいしんの いちげき!!":""), "はやぶさのけんが すべての てきを きりさく!"];
   let lo=Infinity, hi=0;
   al.forEach(e=>{
+    if(e.unagi && rnd(2)===0){ lines.push(`${e.name}は ぬるっと かわした!`); return; }
     let d = crit ? Math.round(P.atk*1.6) : Math.max(1, P.atk - e.def + rnd(5) - 2);
     if(P.weak) d = Math.max(1, Math.round(d*0.75));
     e.hp -= d; lo=Math.min(lo,d); hi=Math.max(hi,d);
     if(al.length<=3) lines.push(`${e.name}に ${d}の ダメージ!`);
   });
   if(al.length>3) lines.push(`${al[0].base} ${al.length}たいに ${lo}〜${hi}の ダメージ!`);
+  const dr = mantleDrain(hi); if(dr) lines.push(`しんそのマントが ちを すった! ゆうしゃの HPが ${dr} かいふく!`);
   enemy = al[0]; flashT = al;
   flashEnemy(()=> say(lines, checkEnemyDown));
 }
@@ -2496,10 +2657,12 @@ function doAttack(){
   if(crit) dmg = Math.round(P.atk*1.6);
   if(P.weak) dmg = Math.max(1, Math.round(dmg*0.75));
   const tg = enemy;   // ひかっている あいだに たたかいが おわっても めいれいの あいてを おぼえておく
+  if(tg.unagi && rnd(2)===0) return say(["ゆうしゃの こうげき!", "ウナギネコは ぬるっと すべって かわした!"], enemyTurn);
   tg.hp -= dmg;
   flashT = [tg];
   flashEnemy(()=>{
     const lines = [`ゆうしゃの こうげき!` + (crit?"\nかいしんの いちげき!!":"") , `${tg.name}に ${dmg}の ダメージ!`];
+    const dr = mantleDrain(dmg); if(dr) lines.push(`しんそのマントが ちを すった! ゆうしゃの HPが ${dr} かいふく!`);
     say(lines, checkEnemyDown);
   });
 }
@@ -2629,6 +2792,7 @@ function checkEnemyDown(){
     if(e.trial) return fatherWin(e);
     if(e.mtrial) return motherWin(e);
     if(e.strial) return sisterWin(e);
+    if(e.vamp) return vampWin(e);
     if(e.legend){
       return say([`${e.name}を たおした!!`, `けいけんち ${e.exp}  ${e.g}ゴールドを かくとく!`], ()=>{
         P.exp += e.exp; P.gold += e.g;
@@ -2702,7 +2866,9 @@ function healOne(a, who, amount){   // who: "hero" か なかまオブジェク�
 function allyAct(a){   // なかまは さくせんに したがって じぶんで うごく
   if(a===LINA_A) return linaAct(a);
   if(a===SIERRA_A) return sierraAct(a);
+  if(a===LUMI_A) return lumiAct(a);
   if(a===DORF_A) return dorfAct(a);
+  if(a===AIRI_A) return airiAct(a);
   const T = tactic, pt = party(), down = pt.filter(x=>x.hp<=0), al = alive();
   const can = k => T==="save" && k!=="revive" ? [] : allySpells(a).filter(s=> s.k===k && a.mp>=s.mp);
   const best = list => list.sort((x,y)=>(y.pow?y.pow(a):0)-(x.pow?x.pow(a):0))[0];
@@ -2803,7 +2969,7 @@ function enemyTurn(){   // 生きている敵が1体ずつ順番に行動する
     return say([al.length>1 ? "まものたちは とまったときの なかにいる!" : `${al[0].name}は とまったときの なかにいる!`], playerCommand);
   }
   if(isHorde()) return hordeTurn(al);
-  actQ = al.flatMap(e=> e.legend ? [e,e] : [e]); enemyNext();   // でんせつの りゅうは 1ターンに 2かい うごく
+  actQ = al.filter(e=>{ if(e.wink>0){ e.wink--; return false; } return true; }).flatMap(e=> e.legend ? [e,e] : [e]); enemyNext();   // でんせつの りゅうは 1ターンに 2かい うごく
 }
 function hordeTurn(al){
   let dmg=0, nS=0, nF=0, nA=0;
@@ -2965,6 +3131,21 @@ function specialAct(){   // 新しい モンスターの とくぎ。つかわ�
   const e = enemy;
   if(e.adv) return advAct(e);
   if(e.sp==="mother") return motherAct(e);
+  if(e.sp==="vamp") return vampAct(e);
+  if(e.sp==="unagi"){
+    const r = rnd(10);
+    if(r<3){ say(["ウナギネコは ニュルニュルと みずの なかへ にげていった…"], ()=> endBattle(false)); return true; }
+    if(r<5){ say(["ウナギネコは かおを あらっている。","「ニャ〜」"], enemyNext); return true; }
+    if(r===5){ say(["ウナギネコは ぬるぬるの からだで まとわりついた!","ゆうしゃは すべって ころんだ! うごけない!"], ()=>{ P.frozen = true; enemyNext(); }); return true; }
+    hitPlayer(Math.max(1, e.atk - P.def + rnd(6)), ["ウナギネコは ねこパンチを くりだした!"]); return true;
+  }
+  if(e.sp==="vbat" && rnd(10)<3){
+    const d = Math.max(1, e.atk - P.def + rnd(6)); const hl = Math.min(e.maxhp-e.hp, Math.round(d*0.8)); e.hp += hl;
+    hitPlayer(d, [`${e.name}は ゆうしゃに かみついた!`, ...(hl>0 ? [`${e.name}は ちを すって ${hl} かいふくした!`] : [])]); return true;
+  }
+  if(e.sp==="vghost" && rnd(10)<3){
+    say([`${e.name}「…おかえりなさいませ……」`, "つめたい てが ゆうしゃを なでた…", "ゆうしゃは ぞっとして うごけない!"], ()=>{ P.frozen = true; enemyNext(); }); return true;
+  }
   if(e.sp==="sister") return sisterAct(e);
   if(e.sp==="legend"){
     const r = rnd(10);
@@ -3051,6 +3232,8 @@ function checkLevelUp(done){
   } else done();
 }
 function endBattle(won){
+  const mgBye = MG.guest; if(MG.guest){ MG.guest = false; MG.seen++; }
+  if(mgBye) setTimeout(()=>{ if(state==="field" && !typing && !waitTap && !menu) lumiBye(); }, 0);
   enemy=null; enemies=[]; state="field"; encGuard = won?2:1; allyIdx = 0;
   const woke = party().filter(a=>a.hp<=0); woke.forEach(a=>{ a.hp = 1; });
   if(woke.length) setTimeout(()=>{ if(state==="field" && !typing && !waitTap && !menu) say([`${woke.map(a=>a.name).join("と ")}は きを とりもどした。`], fieldMsgEnd); }, 0);
@@ -3532,7 +3715,7 @@ function startBattleList(list, appear){   // ちがう しゅるいの てきを
   state="battle"; P.charm=false; P.guard=false; P.weak=false; P.soft=false; P.frozen=false; P.sleep=false;
   allyIdx = 0; shieldT = 0; party().forEach(a=>{ a.hp = Math.min(a.hp, a.maxhp()); a.mp = Math.min(a.mp, a.maxmp()); });
   drawBattle(); updateStat();
-  say(appear, playerCommand);
+  say([...appear, ...lumiArrive()], playerCommand);
 }
 function advAct(e){   // ぼうけんしゃの こうどう。false なら ふつうの こうげき
   if(e.sp==="adv_priest"){
@@ -3884,6 +4067,11 @@ function pickFish(){
 }
 function fishCatch(){
   FISH_ST.bite = false; drawFishing();
+  if(rnd(100) < 4){   // ウナギネコが かかった!
+    return say(["ぐいぐい ひっぱる…! にょろにょろ してる…?", "つりあげたら ウナギネコ だった!!"], ()=>{
+      clearInterval(FISH_ST.iv); FISH_ST.on = false; FISH_ST.bite = false; state = "field"; startBattle(unagiProto());
+    });
+  }
   const f = pickFish(), cm = f.cm[0] + rnd(f.cm[1]-f.cm[0]+1);
   if(f.chest){ const g = 200 + rnd(600); P.gold += g; updateStat();
     return say(["おもい…! なにか ひっかかった!", "たからばこを つりあげた!!", `なかには ${g}ゴールド はいっていた!`], fishAgain); }
@@ -4032,16 +4220,19 @@ function barEnter(kind){
     msgwin.textContent = q;
     openMenu(["はい","いいえ"], i=> say(i===0 ? yes : no, ()=> next(i===0)), 60);
   };
-  const intro = kind==="lure" ? ["くらい みせない。カウンターには こわもての マスター。","おんな「わたし いつもの のみたーい♡」"]
+  const intro = kind==="airi" ? ["くらい みせない。カウンターには こわもての マスター。","アイリ「ここ わたしの いきつけなの♡ えんりょ しないでね!」","マスター「…いらっしゃい、アイリちゃん」","アイリ「わたし いつもの! ゆうしゃさんにも おなじの!」"]
+              : kind==="lure" ? ["くらい みせない。カウンターには こわもての マスター。","おんな「わたし いつもの のみたーい♡」"]
               : kind==="catch" ? ["キャッチ「ここっす! じゃ ごゆっくり!」","キャッチは どこかへ きえた。","マスター「…いらっしゃい」"]
               : ["ネオンの かんばんの バーに はいった。","マスター「…いらっしゃい」"];
   say(intro, ()=>{
-    if(kind==="lure"){
-      const n = 3 + rnd(3); items.push([`おんなの カクテル ×${n}`, 8000*n]);
-      ask("おんな「ねえ シャンパン タワー やってみたーい♡ いいでしょ?」",
-        ["おんな「やったー!♡」","シャンパンタワーが つみあがっていく…"], ["おんな「えー… けちー」"], (y)=>{
+    if(kind==="lure" || kind==="airi"){
+      const who = kind==="airi" ? "アイリ" : "おんな";
+      const n = 3 + rnd(3); items.push([`${who}の カクテル ×${n}`, 8000*n]);
+      if(kind==="airi") items.push(["ゆうしゃの カクテル ×2", 16000]);
+      ask(kind==="airi" ? "アイリ「たすけて もらった おいわいに シャンパン タワー しよ♡ ね?」" : "おんな「ねえ シャンパン タワー やってみたーい♡ いいでしょ?」",
+        [`${who}「やったー!♡」`,"シャンパンタワーが つみあがっていく…"], [`${who}「えー… けちー」`], (y)=>{
         if(y) items.push(["シャンパンタワー", 50000]);
-        say(["おんな「ちょっと おてあらい いってくるね♡」","…おんなは もどってこなかった。"], ()=> barBill(kind, items));
+        say([`${who}「ちょっと おてあらい いってくるね♡」`, `…${who}は もどってこなかった。`], ()=> barBill(kind, items));
       });
     } else {
       items.push([kind==="catch" ? "のみほうだい" : "ビール", 3000]);
@@ -4060,7 +4251,7 @@ function barBill(kind, items){
   items.push(["テーブルチャージ", 8000], ["カブキチョウ りょうきん", 10000], ["ゆうしゃ とくべつりょうきん", 10000]);
   const sub = items.reduce((a,x)=>a+x[1],0), svc = Math.round(sub*0.5), total = sub + svc;
   CAFE.bill = total;
-  const warn = kind==="catch" ? "…3000ゴールド ぽっきり では なかったのか!?" : kind==="lure" ? "…はめられた!!" : "…とんでもない きんがくだ!";
+  const warn = kind==="catch" ? "…3000ゴールド ぽっきり では なかったのか!?" : kind==="lure" ? "…はめられた!!" : kind==="airi" ? "…おれい じゃ なかったのか!? アイリに はめられた!!" : "…とんでもない きんがくだ!";
   say(["マスター「おかいけい です」", ...items.map(([n,v])=>`・${n} … ${v}G`), `・サービスりょう 50% … ${svc}G`, `ごうけい ${total}ゴールド!!`, warn], ()=>{
     msgwin.textContent = `せいきゅう ${total}G (もちがね ${P.gold}G)`;
     openMenu(["しはらう","ごねる","けいびへいを よぶ"], i=>{
@@ -4085,6 +4276,153 @@ function barFight(){
   const n = 2 + (P.lv>=20 ? 1 : 0);
   const mk = (s)=> ({name:"こわもての くろふく"+s, hp:45+P.lv*9, atk:13+Math.round(P.lv*2.6), def:6+Math.round(P.lv*1.4), exp:25+P.lv*5, g:0, spr:CHR.BOUNCER, bouncer:true, noRun:true});
   afterWin = cafeWin; startBattleList(["A","B","C"].slice(0,n).map(mk), ["くろふく「おきゃくさん、はらう もんは はらって もらいますよ」"]);
+}
+
+/* ---------- まほうしょうじょ ルミナ: ときどき せんとうに かけつけ、3かい たすけると なかまに なる ---------- */
+function lumiArrive(){
+  MG.guest = false;
+  const e = enemies[0];
+  if(MG.joined || !e || e.boss || e.mini || e.legend || e.guard || CAFE.fight || LEG.trial || inTown || P.lv<3) return [];
+  if(rnd(12)!==0) return [];
+  MG.guest = true; allyFull(LUMI_A); updateStat();
+  const first = MG.seen===0;
+  return ["キラキラ…☆ そらから ほしの ひかりが ふってきた!",
+          "？？？「きらめく ほしよ、わたしに ちからを!」", "？？？「ルミナス☆チェンジ!!」",
+          first ? "まほうしょうじょが あらわれた!" : "まほうしょうじょ ルミナが かけつけた!",
+          first ? "「あいと ほしの まほうしょうじょ ルミナ! たすけに きたよ☆」" : "ルミナ「また あったね☆ いっしょに たたかうよ!」"];
+}
+function lumiAct(a){
+  const pt = party(), al = alive(), T = tactic;
+  const low = [{r:P.hp/P.maxhp, up:P.hp>0}, ...pt.map(x=>({r:x.hp/x.maxhp(), up:x.hp>0}))].filter(m=> m.up && m.r < 0.4);
+  if(T!=="save"){
+    if(low.length && a.mp>=10){
+      a.mp -= 10; const amt = 40 + P.lv*3;
+      healApply("hero", amt+rnd(15)); pt.filter(x=>x.hp>0).forEach(x=> healApply(x, amt+rnd(15)));
+      updateStat(); return say([`${a.name}「みんな がんばって!」`, "ハートフル☆ヒール! みんなの HPが かいふくした!"], enemyTurn);
+    }
+    if(a.mp>=8 && (al.length>1 || rnd(2)===0)){
+      a.mp -= 8; updateStat(); let lo=Infinity, hi=0;
+      const lines = [`${a.name}「ほしたちよ、ふりそそげ!」`, "スターライト☆シャワー!!"];
+      al.forEach(e=>{ const d = Math.max(1, Math.round(a.atk()*1.2) - Math.round(e.def/3) + rnd(12)); e.hp -= d; lo=Math.min(lo,d); hi=Math.max(hi,d); if(al.length<=3) lines.push(`${e.name}に ${d}の ダメージ!`); });
+      if(al.length>3) lines.push(`${al[0].base} ${al.length}たいに ${lo}〜${hi}の ダメージ!`);
+      flashT = al; return flashEnemy(()=> say(lines, checkEnemyDown));
+    }
+  }
+  const tg = weakest();
+  return hitEnemy(a, tg, Math.max(1, a.atk() - Math.round(tg.def/2) + rnd(8)), [`${a.name}は ほしの ステッキで ポカッ!`]);
+}
+function lumiBye(){
+  if(MG.seen >= 3 && !MG.joined){
+    say(["ルミナ「ねえ… ゆうしゃさん」","ルミナ「いっしょに たたかってて わかったの。","  あなたと なら まおうだって たおせる きがする!」","ルミナ「わたしも なかまに いれてくれない?」"], ()=>{
+      openMenu(["なかまに する","ことわる"], i=>{
+        if(i===1) return say(["ルミナ「そっか… また ピンチの ときは とんでくるね☆」"], fieldMsgEnd);
+        MG.joined = true; allyFull(LUMI_A); P.trail = []; drawField(); updateStat();
+        say(["ルミナ「やったぁ! よろしくね☆」","まほうしょうじょ ルミナが なかまに くわわった!","(ルミナは ゆうしゃと おなじ レベルで つよくなる)"], fieldMsgEnd);
+      }, 60);
+    });
+    return;
+  }
+  say(["ルミナ「またね☆ こまったら いつでも よんでね!」","まほうしょうじょは ほしの ひかりと ともに きえていった…"], fieldMsgEnd);
+}
+
+/* ---------- バンパイアの やかた ---------- */
+const VBAT   = {name:"ブラッドバット",   hp:110, atk:50, def:22, exp:240, g:150, spr:CHR.VBAT,   rec:16, sp:"vbat"};
+const VGHOST = {name:"ゆうれいメイド",   hp:140, atk:56, def:26, exp:300, g:190, spr:CHR.VGHOST, rec:18, sp:"vghost"};
+function drawMansionBg(){
+  const g=ctx.createLinearGradient(0,0,0,132); g.addColorStop(0,"#120812"); g.addColorStop(1,"#2a1020");
+  ctx.fillStyle=g; ctx.fillRect(0,0,CW,132);
+  ctx.fillStyle="#1d0b16"; for(let x=0;x<CW;x+=40) ctx.fillRect(x,0,4,132);   // はしら
+  // まどと つき
+  ctx.fillStyle="#0a0610"; ctx.fillRect(96,14,48,58); ctx.fillStyle="#1a1030"; ctx.fillRect(100,18,40,50);
+  ctx.fillStyle="#fff7c2"; ctx.beginPath(); ctx.arc(126,36,10,0,Math.PI*2); ctx.fill();
+  ctx.fillStyle="#1a1030"; ctx.beginPath(); ctx.arc(122,33,9,0,Math.PI*2); ctx.fill();
+  ctx.fillStyle="#0a0610"; ctx.fillRect(119,18,2,50); ctx.fillRect(100,42,40,2);
+  // ろうそく
+  [24,60,180,216].forEach((x,i)=>{ ctx.fillStyle="#efe6d0"; ctx.fillRect(x,60,4,12); ctx.fillStyle = (bobT+i)%4<2 ? "#ffb300" : "#ffd54f"; ctx.fillRect(x+1,55,2,5); });
+  ctx.fillStyle="#3a0d18"; ctx.fillRect(0,132,CW,CH-132);
+  ctx.fillStyle="#8e1b1b"; ctx.fillRect(50,126,140,6); ctx.fillStyle="#c9a227"; ctx.fillRect(50,126,140,1);
+}
+function vampProto(){
+  const dl = Math.round(55 + P.lv*0.45);
+  return {name:"しんそ ノクターン", hp:dl*40, atk:Math.round(dl*2.3)+15, def:Math.round(dl*0.8), exp:Math.min(60000, dl*80), g:Math.min(9999, dl*40),
+          spr:CHR.VAMPIRE, mini:true, noClone:true, noRun:true, sp:"vamp", dl, vamp:true};
+}
+function vampAct(e){
+  const r = rnd(12);
+  if(r<3){   // きゅうけつ
+    const d = Math.round(e.dl*1.0) + rnd(Math.round(e.dl*0.3)); const hl = Math.min(e.maxhp-e.hp, d);
+    e.hp += hl;
+    hitPlayer(d, [`${e.name}は ゆうしゃの くびすじに きばを たてた!`, ...(hl>0 ? [`${e.name}は ちを すって ${hl} かいふくした!`] : [])]);
+    return true;
+  }
+  if(r<5){   // コウモリの むれ: ぜんいん
+    const pt = party().filter(a=>a.hp>0), base = ()=> Math.round(e.dl*0.5) + rnd(Math.round(e.dl*0.25));
+    const lines = [`${e.name}の マントから コウモリの むれが とびだした!`];
+    pt.forEach(a=>{ let d = base(); if(shieldT>0) d = Math.round(d*0.7); a.hp = Math.max(0, a.hp-d); lines.push(`${a.name}は ${d}の ダメージ!` + (a.hp<=0 ? ` ${a.name}は たおれた!` : "")); });
+    const d = applyGuard(softDmg(base())); P.hp = Math.max(0, P.hp-d); lines.push(`ゆうしゃは ${d}の ダメージを うけた!`);
+    shakeScreen(()=>{ updateStat(); say(lines, ()=>{ if(P.hp<=0) return gameOver(); enemyNext(); }); });
+    return true;
+  }
+  if(r===5 && !P.charm){ P.charm = true; say([`${e.name}の あかい ひとみが ひかった…`, "みりょうの まなざし! ゆうしゃは めろめろに なった!"], enemyNext); return true; }
+  if(r===6){ say([`${e.name}「ふふ… ひさしぶりの ごちそうだ」`, `${e.name}は ワイングラスを かたむけている。`], enemyNext); return true; }
+  return false;
+}
+function mantleDrain(dmg){   // しんそのマント: あたえた ダメージの 15% かいふく
+  if(P.arm!==7 || P.hp>=P.maxhp) return 0;
+  const hl = Math.min(P.maxhp-P.hp, Math.max(1, Math.round(dmg*0.15))); P.hp += hl; updateStat(); return hl;
+}
+/* ---------- ゆるクマ ポルル(オリジナルの ゆるキャラ) ---------- */
+const PORU = {gift:false};
+function poruDance(){
+  P.hp = P.maxhp; P.mp = P.maxmp; party().forEach(allyFull); updateStat();
+  return ["♪ポル ポル ポルル〜 ゆるっと いこう〜♪","みんなで いっしょに おどった!","なんだか げんきが わいてきた! (みんなの HP・MP かいふく)"];
+}
+function poruruTalk(){
+  say(["ポルル「ポルポル〜! ぼく ゆるクマの ポルルだよ!」","ポルル「アキハバラの おうえんたいしを してるんだ!」"], ()=>{
+    msgwin.textContent = "ポルル「なにして あそぶ?」";
+    openMenu(["いっしょに おどる","しゃしんを とる","プレゼント ちょうだい","バイバイ"], i=>{
+      if(i===0) return say(poruDance(), fieldMsgEnd);
+      if(i===1) return say(["パシャッ!","ポルルは きめポーズを した!","…すこし ブレていた。","ポルル「もういっかい とる?」"], fieldMsgEnd);
+      if(i===2){
+        if(PORU.gift) return say(["ポルル「きょうの プレゼントは もう あげたよ〜」","ポルル「また こんど ね!」"], fieldMsgEnd);
+        PORU.gift = true; P.herbs = Math.min(127, P.herbs+3); updateStat();
+        return say(["ポルル「はい、どうぞ!」","やくそうを 3こ もらった!"], fieldMsgEnd);
+      }
+      say(["ポルル「バイバイ ポル〜!」"], fieldMsgEnd);
+    }, 40);
+  });
+}
+function poruruField(){
+  state = "busy";
+  say(["むこうから しろい まるい ものが ころがってきた…","ゆるクマの ポルルだ!","ポルル「あっ ゆうしゃさん! たびの おうえんに きたよ〜!」", ...poruDance(), "ポルル「がんばってね〜! ポルポル〜!」","ポルルは ころがりながら さっていった。"], ()=>{ state = "field"; fieldMsgEnd(); });
+}
+function unagiProto(){   // ウナギネコ: ねこの あたまに うなぎの からだ。すぐ にげるが けいけんちが おいしい
+  return {name:"ウナギネコ", hp:20+P.lv*2, atk:8+P.lv, def:4+Math.round(P.lv*0.8), exp:60+P.lv*25, g:150+P.lv*5, spr:CHR.UNAGI, sp:"unagi", unagi:true, noClone:true};
+}
+function vampEvent(){
+  state = "busy";
+  say(["ふるびた ひつぎが ある…","…ギギギ…… ふたが ゆっくりと ひらいた!","？？？「よる おそくに たずねてくるとは… ぶれいな きゃくだ」",
+       "「わがなは ノクターン。この やかたの あるじにして しんその バンパイア」","ノクターン「ちょうど のどが かわいていた ところだ… その ち、いただこう!」"],
+      ()=> startBattle(vampProto()));
+}
+function vampWin(e){
+  say([`${e.name}を たおした!!`, `けいけんち ${e.exp}  ${e.g}ゴールドを かくとく!`], ()=>{
+    P.exp += e.exp; P.gold += e.g;
+    checkLevelUp(()=> allyLevelMsg(e.exp, ()=>{ afterWin = vampAfter; endBattle(true); }));
+  });
+}
+function vampAfter(){
+  state = "busy"; VAMP.dead = true; drawField();
+  const had = ARMORS[P.arm].v, lines = ["ノクターン「ば… ばかな… この わたしが…」","ノクターンは きりと なって きえていった…","あとには くろい マントが のこされていた。","しんそのマントを てにいれた!! (しゅび+26・こうげきで HPを すう)"];
+  const fin = ()=>{ state = "field"; drawField(); updateStat(); fieldMsgEnd(); };
+  if(had < 26 || P.arm===7){ P.arm = 7; calcStats(true); lines.push("しんそのマントを そうびした!"); return say(lines, fin); }
+  say(lines, ()=>{
+    msgwin.textContent = `いまの ${ARMORS[P.arm].n}(+${had})と とりかえる? (マントは +26 だが こうげきで HPを すう)`;
+    openMenu(["マントに きがえる","いまの ぼうぐの まま"], i=>{
+      if(i===0){ P.arm = 7; calcStats(true); return say(["しんそのマントを そうびした!"], fin); }
+      say(["ゆうしゃは マントを やかたに のこしていった。","(ふっかつのじゅもんで やりなおせば ノクターンも よみがえる…)"], fin);
+    }, 60);
+  });
 }
 
 /* ---------- タイトル ---------- */
@@ -4121,7 +4459,7 @@ function startGame(lv, quiet){
   state="field"; lap=1;
   P.x=3; P.y=3; P.lv=lv||1; P.exp=0; P.gold=20; P.herbs=3;
   if(P.lv>=9999){ P.gold=65535; P.herbs=99; }   // かみ: じゅもんに のこせる さいだいの おかねと やくそう
-  P.wpn=0; P.arm=0; P.ring=false; inDungeon=false; curD=null; inTown=false; curT=null; dng.opened={}; dng.guardDead=false; fst.opened={}; fst.guardDead=false; Q.active={}; Q.prog={}; Q.done={}; ESC.saved=false; DESC.stage=0; for(const k in VISITED) delete VISITED[k]; VISITED.alba=true; afterWin=null; P.trail=[]; PARTY.length=0; ALLIES.forEach(a=>{ a.lv=1; a.exp=0; }); tactic="balance"; shieldT=0; LEG.joined=false; LEG.fd=false; LEG.trial=false; LEG.steps=0; LEG.need=120; LEG.msteps=0; LEG.mneed=100; P.tear=false; LEG.ssteps=0; LEG.sneed=100; P.sis=false; BOUNTY.cur=null; BOUNTY.board=null; BOUNTY.cleared=0; P.rod=0; P.fish={}; P.coins=0;
+  P.wpn=0; P.arm=0; P.ring=false; inDungeon=false; curD=null; inTown=false; curT=null; dng.opened={}; dng.guardDead=false; fst.opened={}; fst.guardDead=false; Q.active={}; Q.prog={}; Q.done={}; ESC.saved=false; DESC.stage=0; AIRI.stage=0; for(const k in VISITED) delete VISITED[k]; VISITED.alba=true; afterWin=null; P.trail=[]; PARTY.length=0; ALLIES.forEach(a=>{ a.lv=1; a.exp=0; }); tactic="balance"; shieldT=0; VAMP.dead=false; DUNG.mansion.st.opened={}; MG.joined=false; MG.guest=false; MG.seen=0; LEG.joined=false; LEG.fd=false; LEG.trial=false; LEG.steps=0; LEG.need=120; LEG.msteps=0; LEG.mneed=100; P.tear=false; LEG.ssteps=0; LEG.sneed=100; P.sis=false; BOUNTY.cur=null; BOUNTY.board=null; BOUNTY.cleared=0; P.rod=0; P.fish={}; P.coins=0;
   calcStats(false); P.hp=P.maxhp; P.mp=P.maxmp;
   encGuard=3;
   drawField(); updateStat();
@@ -4253,7 +4591,9 @@ function drawDngBg(){
 const KANA = "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわがぎぐげござじずぜぞだぢづでどばびぶべぼ"; // 64文字 = 6ビット
 const CHEST_KEYS = ["1,14","11,10","23,12","1,1","12,1"];
 const FCHEST_KEYS = ["3,3","22,3","21,9","22,1"];
-const SPELL_F   = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1],["rod",2],["ak",1],["kb",1]];
+const SPELL_F   = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1],["rod",2],["ak",1],["kb",1],["mg",1],["ai",2]];
+const SPELL_14K = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1],["rod",2],["ak",1],["kb",1],["mg",1]];   // アイリが できる前
+const SPELL_14J = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1],["rod",2],["ak",1],["kb",1]];   // まほうしょうじょが くる前
 const SPELL_14I = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1],["rod",2],["ak",1]];   // カブキチョウが できる前
 const SPELL_14H = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1],["rod",2]];   // アキハバラが できる前
 const SPELL_14G = [["lv",14],["gold",16],["herbs",7],["flags",7],["wpn",3],["arm",3],["lap",4],["ff",5],["qd",8],["pt",3],["tw",2],["es",4],["lg",1],["cs",1],["fd",1],["md",1],["sd",1]];   // つりが できる前
@@ -4276,11 +4616,11 @@ function spellState(){
   CHEST_KEYS.forEach((k,i)=>{ if(dng.opened[k]) flags |= 4<<i; });
   let ff = fst.guardDead?1:0;
   FCHEST_KEYS.forEach((k,i)=>{ if(fst.opened[k]) ff |= 2<<i; });
-  let qd = 0; QUESTS.forEach((q,i)=>{ if(Q.done[i]) qd |= 1<<i; });
+  let qd = 0; QUESTS.forEach((q,i)=>{ if(Q.done[i] && i<8) qd |= 1<<i; });
   let pt = 0; PARTY.forEach(a=>{ pt |= 1<<a.id; });
   const lvs = {}; PARTY.forEach(a=>{ lvs["l"+a.id] = Math.min(a.lv, 127); });
   return { lv:Math.min(P.lv,16383), gold:Math.min(P.gold,65535), herbs:Math.min(P.herbs,127), flags, wpn:P.wpn, arm:P.arm, lap:Math.min(lap-1,15), ff, qd, pt, tw:(VISITED.berna?1:0)|(VISITED.horn?2:0),
-           es:(ESC.saved?1:0)|(Q.active[5]?2:0)|(DESC.stage?4:0)|(Q.active[6]?8:0), lg:LEG.joined?1:0, cs:VISITED.lasbel?1:0, fd:LEG.fd?1:0, md:P.tear?1:0, sd:P.sis?1:0, rod:P.rod||0, ak:VISITED.akiba?1:0, kb:VISITED.kabuki?1:0, ...lvs };   // たすけた人: リーナ(たすけた/つれている) ダリア(たすけた/つれている)
+           es:(ESC.saved?1:0)|(Q.active[5]?2:0)|(DESC.stage?4:0)|(Q.active[6]?8:0), lg:LEG.joined?1:0, cs:VISITED.lasbel?1:0, fd:LEG.fd?1:0, md:P.tear?1:0, sd:P.sis?1:0, rod:P.rod||0, ak:VISITED.akiba?1:0, kb:VISITED.kabuki?1:0, mg:MG.joined?1:0, ai:Q.active[8] ? 1 : Math.min(3, AIRI.stage===2 ? 2 : 0), ...lvs };   // たすけた人: リーナ(たすけた/つれている) ダリア(たすけた/つれている)
 }
 function spellHash(s, F){   // どのビットが変わっても検査値が変わるよう、かき混ぜる
   let h = 5381;
@@ -4307,8 +4647,8 @@ function encodeSpell(s){
 }
 function decodeSpell(text){
   const t = text.replace(/[\s　]/g,"");
-  if(t.length>=13 && t.length<=19){
-    const s = decodeAllyLv(t, SPELL_F) || decodeAllyLv(t, SPELL_14I) || decodeAllyLv(t, SPELL_14H) || decodeAllyLv(t, SPELL_14G) || decodeAllyLv(t, SPELL_14F) || decodeAllyLv(t, SPELL_14E) || decodeAllyLv(t, SPELL_14D) || decodeAllyLv(t, SPELL_14C) || decodeAllyLv(t, SPELL_14B) || decodeAllyLv(t, SPELL_14A) || decodeAllyLv(t, SPELL_13C) || decodeAllyLv(t, SPELL_13B) || decodeAllyLv(t, SPELL_13A); if(s) return s;
+  if(t.length>=13 && t.length<=20){
+    const s = decodeAllyLv(t, SPELL_F) || decodeAllyLv(t, SPELL_14K) || decodeAllyLv(t, SPELL_14J) || decodeAllyLv(t, SPELL_14I) || decodeAllyLv(t, SPELL_14H) || decodeAllyLv(t, SPELL_14G) || decodeAllyLv(t, SPELL_14F) || decodeAllyLv(t, SPELL_14E) || decodeAllyLv(t, SPELL_14D) || decodeAllyLv(t, SPELL_14C) || decodeAllyLv(t, SPELL_14B) || decodeAllyLv(t, SPELL_14A) || decodeAllyLv(t, SPELL_13C) || decodeAllyLv(t, SPELL_13B) || decodeAllyLv(t, SPELL_13A); if(s) return s;
     if(t.length===13){ const o = decodeWith(t, SPELL_13A); if(o){ ALLIES.forEach(a=>{ if(o.pt & (1<<a.id)) o["l"+a.id] = Math.min(o.lv, ALLY_MAXLV); }); return o; } }   // なかまの レベルが できる前の13文字
     return null;
   }
@@ -4363,7 +4703,7 @@ function loadGame(s){
   CHEST_KEYS.forEach((k,i)=>{ if(s.flags & (4<<i)) dng.opened[k]=true; });
   fst.guardDead = !!(s.ff&1);
   FCHEST_KEYS.forEach((k,i)=>{ if(s.ff & (2<<i)) fst.opened[k]=true; });
-  QUESTS.forEach((q,i)=>{ if(s.qd & (1<<i)) Q.done[i]=true; });
+  QUESTS.forEach((q,i)=>{ if(i<8 && (s.qd & (1<<i))) Q.done[i]=true; });
   if(s.tw&1) VISITED.berna = true; if(s.tw&2) VISITED.horn = true;
   ESC.saved = !!(s.es&3); DESC.stage = (s.es&12) ? 1 : 0;
   if((s.es&2) && !Q.done[5]){ Q.active[5] = true; allyFull(LINA_A); }
@@ -4372,6 +4712,10 @@ function loadGame(s){
   if(s.cs) VISITED.lasbel = true;
   if(s.ak) VISITED.akiba = true;
   if(s.kb) VISITED.kabuki = true;
+  MG.joined = !!s.mg; MG.guest = false; if(MG.joined) allyFull(LUMI_A);
+  delete Q.active[8]; delete Q.done[8]; AIRI.stage = 0;
+  if(s.ai===1){ AIRI.stage = 1; Q.active[8] = true; allyFull(AIRI_A); }
+  if(s.ai===2){ AIRI.stage = 2; Q.done[8] = true; }
   if(s.fd){ LEG.fd = true; }
   P.tear = !!s.md; P.sis = !!s.sd; P.rod = Math.min(2, s.rod||0);
   ALLIES.forEach(a=>{ if(s.pt & (1<<a.id)){ a.lv = Math.max(1, Math.min(ALLY_MAXLV, s["l"+a.id] || 1)); a.exp = 0; PARTY.push(a); allyFull(a); } });
@@ -4383,7 +4727,7 @@ const spellbox = document.getElementById("spellbox"), spellin = document.getElem
 function openSpellInput(){
   state="spell"; spellerr.textContent=""; spellin.value="";
   try{ spellin.value = localStorage.getItem("zorde_spell") || ""; }catch(e){}
-  spellbox.hidden=false; msgwin.textContent="ひらがな14〜19もじ。くうはくは あってもなくても よい。";
+  spellbox.hidden=false; msgwin.textContent="ひらがな14〜20もじ。くうはくは あってもなくても よい。";
   setTimeout(()=>spellin.focus(), 0);
 }
 function submitSpell(){
@@ -4506,6 +4850,46 @@ function bountyMenu(){
   }, 20);
 }
 
+/* ---------- 人助け3: アルバの ちかくで たおれていた アイリを カブキチョウへ(…そして) ---------- */
+function airiEvent(){
+  if(AIRI.stage===1) return askAiri();
+  say(["おんなの ひとが たおれている…","おんな「う… うう……」"], ()=>{
+    openMenu(["たすけおこす","たちさる"], i=>{
+      if(i===1) return say(["…いまは そっと しておいた。"], fieldMsgEnd);
+      say(["ゆうしゃは おんなの ひとを たすけおこした。","おんな「あ… ありがとう…」","…その とき くさむらから まものが とびだしてきた!"], ()=>{
+        afterWin = ()=>{ AIRI.stage = 1; drawField(); askAiri(true); };
+        startBattle(MONS[0], P.lv<3 ? 1 : 2);
+        enemies.forEach(e=>{ e.noRun = true; });
+      });
+    }, 60);
+  });
+}
+function askAiri(first){
+  const intro = first
+    ? ["まものを おいはらった!","おんな「わたし アイリ。カブキチョウに かえる とちゅうで","  まものに おそわれて きを うしなっていたの…」"]
+    : ["アイリ「…やっぱり ひとりじゃ こわいわ」"];
+  say([...intro, "アイリ「おねがい! カブキチョウまで つれていって くれない?","  ついたら ちゃんと おれいを するから♡」"], ()=>{
+    openMenu(["つれていく","ことわる"], k=>{
+      if(k!==0) return say(["アイリ「…そう。ここで すこし やすんでいくわ」"], fieldMsgEnd);
+      Q.active[8] = true; P.trail = []; allyFull(AIRI_A); drawField(); updateStat();
+      say(["アイリが ついてくることに なった!","(にしの はずれの カブキチョウまで つれていこう。たたかいでも てつだってくれる)"], fieldMsgEnd);
+    }, 60);
+  });
+}
+function airiAct(a){   // アイリ(ゲスト): ときどき ウインクで てきを みとれさせる
+  const al = alive();
+  if(al.length && rnd(4)===0){
+    const tg = al[rnd(al.length)]; tg.wink = 1;
+    return say([`${a.name}は ${tg.name}に ウインクした♡`, `${tg.name}は みとれて うごけない!`], checkEnemyDown);
+  }
+  return hitEnemy(a, weakest(), Math.max(1, a.atk() - Math.round(weakest().def/2) + rnd(4)), [`${a.name}は ハンドバッグで なぐった!`]);
+}
+function airiArrive(){
+  delete Q.active[8]; AIRI.stage = 2; Q.done[8] = true; P.trail = []; drawField(); updateStat();
+  say(["ここは カブキチョウ。","アイリ「ついた〜! ほんとうに ありがとう♡」","アイリ「ねえ、おれいが したいの。","  わたしの いきつけの いい おみせが あるから いこ!」",
+       "クエスト『アイリを カブキチョウへ』 クリア!","…アイリに うでを くまれて うらどおりの みせに つれていかれた。"], ()=> barEnter("airi"));
+}
+
 /* ---------- 人助け2: さばくで たおれている しょうにん ダリアを オアシスへ ---------- */
 function dorfEvent(){
   if(DESC.stage===1) return askDorf();
@@ -4578,6 +4962,8 @@ function askEscort(first){
   });
 }
 function escortArrive(T){   // 町や村に ついたとき
+  if(Q.active[8] && T===TOWNS.kabuki){ airiArrive(); return true; }
+  if(Q.active[8] && !Q.active[5]){ say([`ここは ${T.name}。`,"アイリ「ここじゃ ないの。カブキチョウは にしの はずれよ」"], fieldMsgEnd); return true; }
   if(!Q.active[5]) return false;
   if(T!==TOWNS.berna){ say([`ここは ${T.name}。`,"リーナ「わたしの むらは もっと ひがしです。","  かわを わたった さきの ほうです」"], fieldMsgEnd); return true; }
   delete Q.active[5]; Q.done[5] = true;
@@ -4615,6 +5001,7 @@ const QUESTS = [
     ask:["「わしは むかし はやぶさの ように はやい けんで しられた けんしじゃ」","「魔王城の くろがねのきしを 3たい たおせたら"," わしの あいけん『はやぶさのけん』を ゆずろう」"],
     clear:["「みごと! その うでなら この けんを つかいこなせよう」"],
     thanks:["「はやぶさのけんは いちどに すべての てきを きりつける」","「だいじに つかってくれよ」"] },
+  { name:"アイリを カブキチョウへ", where:"カブキチョウ", escort:true, reward:{} },   // 8: じゅもんには ai で のこす
 ];
 const Q = {active:{}, prog:{}, done:{}};
 const questMet = i => QUESTS[i].check ? QUESTS[i].check() : (Q.prog[i]||0) >= QUESTS[i].need;
@@ -4715,7 +5102,7 @@ function openFieldMenu(){
     fieldMsgEnd();
   });
 }
-const MAPCOL = {"b":"#a1887f","U":"#3e2723",".":"#2e7d32","F":"#1b5e20","M":"#6d4c41","~":"#1565c0","D":"#c9a227","B":"#a1887f","T":"#ffffff","C":"#ff1744","E":"#3e2723","o":"#42a5f5","p":"#43a047","L":"#ffd54f"};
+const MAPCOL = {"b":"#a1887f","U":"#3e2723",".":"#2e7d32","F":"#1b5e20","M":"#6d4c41","~":"#1565c0","D":"#c9a227","B":"#a1887f","T":"#ffffff","C":"#ff1744","E":"#3e2723","o":"#42a5f5","p":"#43a047","L":"#ffd54f","h":"#b388ff"};
 function showMap(){
   if(inDungeon) return say([curD===DUNG.castle ? "しろの なかでは ちずが つかえない!" : "ちかでは ちずが つかえない!"], fieldMsgEnd);
   if(inTown) return say(["まちの なかでは ちずは いらないね。"], fieldMsgEnd);
@@ -4726,7 +5113,7 @@ function showMap(){
     ctx.fillStyle = MAPCOL[MAPSRC[y][x]] || "#2e7d32"; ctx.fillRect(ox+x*s, oy+y*s, s, s);
   }
   // めじるし: 町・村・城・オアシスを白わくで
-  [...Object.values(TOWNS).map(t=>[t.world.x,t.world.y]),[30,12],[DENT.x,DENT.y],[DUNG.forest.ent.x,DUNG.forest.ent.y],[DUNG.peak.ent.x,DUNG.peak.ent.y]].forEach(([x,y])=>{
+  [...Object.values(TOWNS).map(t=>[t.world.x,t.world.y]),[30,12],[DENT.x,DENT.y],[DUNG.forest.ent.x,DUNG.forest.ent.y],[DUNG.peak.ent.x,DUNG.peak.ent.y],[DUNG.mansion.ent.x,DUNG.mansion.ent.y]].forEach(([x,y])=>{
     ctx.strokeStyle="#fff"; ctx.lineWidth=1; ctx.strokeRect(ox+x*s-1.5, oy+y*s-1.5, s+3, s+3);
   });
   // いまいる ばしょ(てんめつ)
